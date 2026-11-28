@@ -1,12 +1,18 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""胖鹅TV · 内置列表逐条实测
+"""胖鹅TV · 内置列表逐条实测（端到端口径）
 
 按应用内完全相同的规则去探活：
   1. 普通源：直连 GET（带浏览器 UA），跟随 302
   2. 咪咕源：先取 302 的签名地址，再把
-     cache.ott.fifalive.itv.cmvideo.cn 钉到真实 CDN IP 上取流
+     cache.ott.*.itv.cmvideo.cn 钉到真实 CDN IP 上取流
      （等价于应用里的自定义 Dns）
+
+v1.1 起改成**端到端**判据（关键）：
+  - 拿到 HLS 播放列表还不够，要**真去取第一个分片**。
+    之前只验列表，所以「列表通、分片 404」的台被误判成能播，
+    结果就是「实测全通、手机上播不出」。
+  - 非 HLS（电台的直连音频/视频流）要求 200 + 媒体类型 + 不是 HTML 错误页。
 
 用法:
     python tools/check_streams.py --playlist app/src/main/assets/playlist.m3u \
@@ -21,15 +27,14 @@ import re
 import socket
 import sys
 import urllib.parse
-import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+UA = ("Mozilla/5.0 (Linux; Android 13; PangETV) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/122.0 Safari/537.36")
 MIGU_REFERER = "https://www.miguvideo.com/"
-MIGU_CDN_HOST = "cache.ott.fifalive.itv.cmvideo.cn"
 MIGU_ALIAS_HOST = "base-v4v6-cm-miguvideo.e.cdn.chinamobile.com"
 TIMEOUT = 12
+HTML_RE = re.compile(rb"<\s*(!doctype|html|head|body)", re.I)
 
 
 # ── HTTP 基础件 ─────────────────────────────────────────────────
@@ -47,12 +52,12 @@ class PinnedConnection(http.client.HTTPConnection):
             self._tunnel()
 
 
-def http_get(url, referer=None, pin_host=None, pin_ip=None, timeout=TIMEOUT):
-    """返回 (status, body_head, final_url)。只读，不跟随自动跳转。"""
+def raw_get(url, referer=None, pin_ip=None, timeout=TIMEOUT, limit=8192):
+    """返回 (status, body_bytes, content_type, location)。不跟随跳转。"""
     p = urllib.parse.urlparse(url)
     host = p.hostname
     if not host:
-        return 0, "bad url", url
+        return 0, b"bad url", "", None
     port = p.port or (443 if p.scheme == "https" else 80)
     path = p.path or "/"
     if p.query:
@@ -71,13 +76,14 @@ def http_get(url, referer=None, pin_host=None, pin_ip=None, timeout=TIMEOUT):
             conn = PinnedConnection(host, port, timeout=timeout, pin_ip=pin_ip)
         conn.request("GET", path, headers=headers)
         resp = conn.getresponse()
-        body = resp.read(2048)
+        body = resp.read(limit)
         status = resp.status
+        ct = resp.getheader("Content-Type") or ""
         loc = resp.getheader("Location")
         conn.close()
-        return status, (loc or body.decode("utf-8", "replace")), url
+        return status, body, ct, loc
     except Exception as e:  # noqa: BLE001
-        return 0, "%s: %s" % (type(e).__name__, e), url
+        return 0, ("%s: %s" % (type(e).__name__, e)).encode(), "", None
 
 
 def resolve_alias_ip():
@@ -88,49 +94,88 @@ def resolve_alias_ip():
         return None
 
 
+def is_hls(body):
+    return body[:5] == b"#EXTM" or b"#EXTINF" in body[:400]
+
+
+def first_segment(body, base_url):
+    """从 HLS 播放列表里取第一个分片（相对路径按 base 拼）。"""
+    text = body.decode("utf-8", "replace")
+    for line in text.split("\n"):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if not line.startswith("http"):
+            line = urllib.parse.urljoin(base_url, line)
+        return line
+    return None
+
+
+def looks_like_media(status, ct, body):
+    """非 HLS 的直连流：200 + 媒体类型 + 不是 HTML 错误页。"""
+    if status != 200 or not body:
+        return False
+    if HTML_RE.match(body):
+        return False
+    low = ct.lower()
+    if any(k in low for k in ("mpegurl", "audio", "video", "mp4", "octet-stream",
+                               "mp3", "aac", "mpeg")):
+        return True
+    return False
+
+
+def finish(status, body, ct, final_url, referer=None, pin_ip=None):
+    """按端到端口径给出结论。"""
+    if status != 200:
+        return status, (body[:120].decode("utf-8", "replace") if body else ""), ct, False
+    if is_hls(body):
+        seg = first_segment(body, final_url)
+        if not seg:
+            return status, "HLS 列表里没有分片", ct, False
+        s2, b2, c2, _ = raw_get(seg, referer=referer, pin_ip=pin_ip, limit=2048)
+        if s2 != 200 or not b2:
+            return s2, "分片取不到 %s" % (b2[:60].decode("utf-8", "replace") if b2 else ""), ct, False
+        return status, "HLS + 分片 OK", ct, True
+    if looks_like_media(status, ct, body):
+        return status, "直连媒体流 OK (%s)" % ct[:40], ct, True
+    return status, "正文不像流: %s" % body[:60].decode("utf-8", "replace"), ct, False
+
+
 def probe(url, referer=None):
-    """探活单条地址；咪咕走「302 + DNS 别名」两步。"""
+    """端到端探活：咪咕走「302 + DNS 别名」两步，HLS 还要真取到分片。"""
     host = urllib.parse.urlparse(url).hostname or ""
     is_migu = "cmvideo.cn" in host
+    ref = referer or MIGU_REFERER
 
-    if is_migu and MIGU_CDN_HOST not in host:
-        # 第一步：拿 302 里的签名地址
-        status, payload, _ = http_get(url, referer=referer or MIGU_REFERER)
-        if status != 302 or not payload.startswith("http"):
-            return status, (payload or "")[:120], False
-        target = payload
-    else:
-        target = url
+    target = url
+    if is_migu:
+        status, body, ct, loc = raw_get(url, referer=ref)
+        if status in (301, 302, 303, 307, 308) and loc:
+            target = loc
+        else:
+            # 有些咪咕地址直接返回列表，不跳转
+            return finish(status, body, ct, url, referer=ref)
 
     pin = None
     tgt_host = urllib.parse.urlparse(target).hostname or ""
     if tgt_host.startswith("cache.ott.") and tgt_host.endswith("itv.cmvideo.cn"):
-        # 咪咕所有取流主机都被污染成 1.1.1.1，统一钉到真实 CDN IP
         pin = resolve_alias_ip()
         if not pin:
-            return 0, "无法解析别名 %s" % MIGU_ALIAS_HOST, False
+            return 0, "无法解析别名 %s" % MIGU_ALIAS_HOST, "", False
 
-    # 注意：第二跳也要带 Referer，早前这里漏了，导致 CDN 一律 403
-    status, payload, final = http_get(target, referer=referer or MIGU_REFERER, pin_ip=pin)
-    # 咪咕签名地址可能再 302 一次，继续跟
+    status, body, ct, loc = raw_get(target, referer=ref, pin_ip=pin)
     hops = 0
-    while status in (301, 302, 303, 307, 308) and payload.startswith("http") and hops < 3:
-        target = payload
+    while status in (301, 302, 303, 307, 308) and loc and hops < 3:
+        target = loc
         hops += 1
-        status, payload, final = http_get(target, referer=referer or MIGU_REFERER, pin_ip=pin)
+        status, body, ct, loc = raw_get(target, referer=ref, pin_ip=pin)
 
-    head = payload[:160].replace("\n", " ") if payload else ""
-    ok = status == 200 and ("#EXTM3U" in payload or "#EXTINF" in payload or len(payload) > 60)
-    return status, head, ok
+    return finish(status, body, ct, target, referer=ref, pin_ip=pin)
 
 
 # ── 列表解析 ────────────────────────────────────────────────────
 def parse_playlist(path):
-    """解析 M3U：每个 EXTINF 块产出一个频道，块内所有镜像 URL 归到该频道。
-
-    （早前版本按 URL 行建条目，会把一个频道的多路镜像算成多个频道，
-     并且在 EXTGRP 分组边界上串组；这里已修正。）
-    """
+    """解析 M3U：每个 EXTINF 块产出一个频道，块内所有镜像 URL 归到该频道。"""
     text = open(path, encoding="utf-8").read()
     channels = []
     state = {"group": "其它", "name": "", "attrs": {}, "urls": [], "referer": None}
@@ -140,7 +185,6 @@ def parse_playlist(path):
             channels.append({"group": state["group"], "name": state["name"],
                              "attrs": state["attrs"], "referer": state["referer"],
                              "urls": list(state["urls"])})
-        # 结算后必须清空，否则在 EXTGRP 边界会被重复计入下一个频道
         state["urls"] = []
         state["referer"] = None
 
@@ -162,7 +206,7 @@ def parse_playlist(path):
             state["referer"] = None
             continue
         if line.startswith("#EXTGRP:"):
-            flush()          # 先结算上一组最后一个频道，再切组，避免串组
+            flush()
             state["group"] = line[len("#EXTGRP:"):].strip()
             continue
         if line.startswith("#EXTVLCOPT:"):
@@ -180,7 +224,7 @@ def parse_playlist(path):
 def check_channel(ch):
     attempts = []
     for u in ch["urls"]:
-        status, head, ok = probe(u, ch.get("referer"))
+        status, head, ct, ok = probe(u, ch.get("referer"))
         attempts.append({"url": u, "status": status, "head": head, "ok": ok})
         if ok:
             break
@@ -203,7 +247,7 @@ def main():
     args = ap.parse_args()
 
     channels = parse_playlist(args.playlist)
-    print("共 %d 个频道，开始实测（并发 %d）…" % (len(channels), args.jobs))
+    print("共 %d 个频道，开始端到端实测（并发 %d）…" % (len(channels), args.jobs), flush=True)
     with ThreadPoolExecutor(max_workers=args.jobs) as pool:
         results = list(pool.map(check_channel, channels))
 
@@ -222,7 +266,7 @@ def main():
         print("\n---- 未通过 ----")
         for r in bad:
             last = r["attempts"][-1] if r["attempts"] else {}
-            print("  [%s] %-28s %s  %s" % (r["group"], r["name"], last.get("status"), (last.get("head") or "")[:60]))
+            print("  [%s] %-28s %s  %s" % (r["group"], r["name"], last.get("status"), (last.get("head") or "")[:70]))
 
     if args.json:
         with open(args.json, "w", encoding="utf-8") as f:
