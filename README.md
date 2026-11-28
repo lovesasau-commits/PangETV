@@ -111,8 +111,8 @@ adb install -r PangETV-v1.1.0.apk
 
 ```
 文件名 : PangETV-v1.1.0.apk
-大小   : 7,847,961 字节（约 7.48 MB）
-SHA256 : DE8B6CA2A3D24EC4E2AA3B8A87186CDCB5C8A36AA4CE02FF35A4460FDB59F77E
+大小   : 7,847,887 字节（约 7.48 MB）
+SHA256 : 473982A97888C87AB89AA5E3D1492019725FACFA7149761EA2584DFEF88F816C
 包名   : com.sasau.pangetv
 版本   : 1.1.0 (versionCode 2)
 minSdk : 21 (Android 5.0)   targetSdk : 34
