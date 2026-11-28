@@ -56,6 +56,13 @@ SOURCES = {
     "kr": "https://raw.githubusercontent.com/wujinfeng009/iptv/main/Korean.m3u",
     "kro": "https://iptv-org.github.io/iptv/countries/kr.m3u",
     "radio": "https://raw.githubusercontent.com/junguler/m3u-radio-music-playlists/main/allradio.net/Korea.m3u",
+    # 主流国家频道（iptv-org 的各国公开列表）
+    "jp": "https://iptv-org.github.io/iptv/countries/jp.m3u",
+    "us": "https://iptv-org.github.io/iptv/countries/us.m3u",
+    "fr": "https://iptv-org.github.io/iptv/countries/fr.m3u",
+    "de": "https://iptv-org.github.io/iptv/countries/de.m3u",
+    "uk": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+    "au": "https://iptv-org.github.io/iptv/countries/au.m3u",
     # 只取免费「央视频道」里的 CCTV-5 / CCTV-5+，付费分组一律不碰
     "guovin": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
 }
@@ -63,6 +70,12 @@ SOURCES = {
 CACHE_NAME = {
     "kro": "kr_iptvorg.m3u",
     "guovin": "guovin_result.m3u",
+    "jp": "iptv_jp.m3u",
+    "us": "iptv_us.m3u",
+    "fr": "iptv_fr.m3u",
+    "de": "iptv_de.m3u",
+    "uk": "iptv_uk.m3u",
+    "au": "iptv_au.m3u",
 }
 
 # 镜像上限：候选多、实测挑出活的那一路再前置，所以可以放宽
@@ -78,7 +91,61 @@ G_EVENT = "赛事"
 G_CN = "中国新闻"
 G_KR = "韩国新闻"
 G_RADIO = "韩国电台"
-GROUP_ORDER = [G_FAV, G_MIGU, G_EVENT, G_CN, G_KR, G_RADIO]
+G_INTL = "国际频道"
+GROUP_ORDER = [G_FAV, G_MIGU, G_EVENT, G_CN, G_KR, G_RADIO, G_INTL]
+
+# ── 主流国家频道 ─────────────────────────────────────────────────────
+# iptv-org 的各国列表动辄几百上千条（us 有 1500+），
+# 这里只挑各国真正的全国性主流台，再冠上国家前缀，一眼能看出是哪个国家的。
+INTL_COUNTRIES = {
+    "jp": "日", "us": "美", "fr": "法", "de": "德", "uk": "英", "au": "澳",
+}
+
+COUNTRY_KEEP = {
+    "jp": {
+        "NHK General TV JOJG-DTV", "Nippon TV", "TV Asahi", "Fuji TV", "TV Tokyo",
+        "Cartoon Network (Japan)", "Disney Channel (Japan)", "MTV (Japan)",
+        "CGNTV Japan", "Weathernews", "TV-U Yamagata", "Sakuranbo TV", "GSTV",
+        "YTS Yamagata TV",
+    },
+    "us": {
+        "ABC", "NBC", "PBS", "CNN", "CBS News 24/7", "NBC News NOW", "Newsmax 2",
+        "Bloomberg TV", "HLN", "The Weather Channel", "NBA TV", "NFL Network",
+        "NHL Network", "Fox Sports 1", "Discovery Channel (United States)",
+        "Animal Planet (United States)", "Cartoon Network (United States)",
+        "Nickelodeon (United States)", "AMC (United States)", "Bravo", "SYFY",
+        "USA Network", "A&E", "Lifetime", "Freeform", "CBN News", "RFD-TV",
+    },
+    "fr": {
+        "France 24", "France 2", "France 3", "France 4", "France 5", "TF1",
+        "M6 HD", "arte (France)", "Canal+", "TMC HD", "Euronews French", "LCI HD",
+        "BFM TV", "Eurosport 1", "Eurosport 2", "Mangas", "Science & Vie TV",
+        "Museum TV French", "RMC Decouverte", "Disney Channel (France)",
+        "Nickelodeon (France)", "Gong", "Trace Sport Stars",
+    },
+    "de": {
+        "Das Erste HD", "ZDF", "3sat", "arte (Germany)", "RTL (Germany)",
+        "ProSieben", "BR Fernsehen", "NDR Fernsehen", "MDR Fernsehen",
+        "hr-fernsehen", "rbb Fernsehen", "RTL Zwei", "SAT.1 Gold", "KiKA",
+        "DMAX (Germany)", "n-tv", "Eurosport 1 Germany", "Eurosport 2 Germany",
+        "Sky Sport News", "DAZN 1 Germany", "kabel eins",
+        "Cartoon Network CEE Germany", "Nickelodeon (Germany)", "TELE 5", "VOX",
+    },
+    "uk": {
+        "BBC One", "BBC Two HD", "BBC Four", "BBC News UK HD", "BBC Scotland",
+        "BBC Parliament", "BBC Three", "CBBC", "CBBC HD", "BBC UHD 4",
+        "Channel 4 (United Kingdom)", "Channel 5 (United Kingdom)",
+        "Sky Sports News", "Sky Sports F1", "E4", "More4", "Quest", "5USA",
+        "Discovery Channel (United Kingdom)", "Pop", "TJC",
+        "Eurosport 1 UK", "Eurosport 2 UK", "Tiny Pop", "NOW Rock",
+    },
+    "au": {
+        "ABC TV", "ABC News (Australia)", "ABC TV Plus", "ABC Kids",
+        "ABC Entertains", "10 Bold", "Channel 9 (Australia)", "9Gem", "9Go!",
+        "9Life", "Fox Sports News", "Nickelodeon (Australia)",
+        "Star Channel International",
+    },
+}
 
 # ── 台名归一化 ───────────────────────────────────────────────────────
 CODEC_SUFFIX_RE = re.compile(
@@ -137,8 +204,15 @@ def canon_cn(name):
 
 def norm_name(name):
     """去掉上游挂在台名后的画质/状态后缀，用来对齐同一个台。"""
-    n = re.sub(r"\s*\(\d{3,4}p\)", "", name)
+    n = re.sub(r"\s*\(\d{3,4}[pi]?\)", "", name)
     n = re.sub(r"\s*\[.*?\]", "", n)
+    return n.strip()
+
+
+def norm_intl_name(name):
+    """国际频道的台名归一化：去画质后缀、HD 尾巴等。"""
+    n = norm_name(name)
+    n = re.sub(r"\s+HD$", "", n)
     return n.strip()
 
 
@@ -518,8 +592,20 @@ def build(cache_dir, offline, prune_names, rank):
     radio = apply_kr_patch(radio)
     print("  · 韩国电台：%d 个" % len(radio))
 
+    # ── 6) 国际频道（日/美/法/德/英/澳 的全国性主流台）──
+    intl = []
+    for c, keep in COUNTRY_KEEP.items():
+        prefix = INTL_COUNTRIES[c]
+        for e in parsed.get(c, []):
+            n = norm_intl_name(e["name"])
+            if n not in keep:
+                continue
+            intl.append(dict(e, name="%s %s" % (prefix, n)))
+    intl = merge_mirrors(intl)
+    print("  · 国际频道：%d 个" % len(intl))
+
     pools = {G_CN: cn, G_MIGU: migu_sport, G_EVENT: event,
-             G_KR: kr, G_RADIO: radio}
+             G_KR: kr, G_RADIO: radio, G_INTL: intl}
 
     # ── 6) 实测可用镜像前置 ──
     if rank:
@@ -558,7 +644,7 @@ def build(cache_dir, offline, prune_names, rank):
     print("  · 常用：%d 个" % len(fav))
 
     groups = [(G_FAV, fav)]
-    for g in (G_MIGU, G_EVENT, G_CN, G_KR, G_RADIO):
+    for g in (G_MIGU, G_EVENT, G_CN, G_KR, G_RADIO, G_INTL):
         groups.append((g, pools[g]))
     return groups
 
