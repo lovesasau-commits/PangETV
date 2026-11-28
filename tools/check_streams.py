@@ -37,6 +37,21 @@ TIMEOUT = 12
 HTML_RE = re.compile(rb"<\s*(!doctype|html|head|body)", re.I)
 
 
+def safe_text(b, limit=120):
+    """把响应正文转成可读文本。
+
+    流媒体源返回的正文经常是**二进制**（TS 分片之类），
+    直接 decode 会把不可见字节写进 CSV 证据文件，
+    还会让「逐字节比对远端与本地」这种校验失真。
+    这里只保留可打印字符，其余替换成 ·。
+    """
+    if not b:
+        return ""
+    s = b[:limit].decode("utf-8", "replace")
+    out = "".join(c if (c.isprintable() or c in "\t") else "·" for c in s)
+    return out.replace("\r", " ").replace("\n", " ")
+
+
 # ── HTTP 基础件 ─────────────────────────────────────────────────
 class PinnedConnection(http.client.HTTPConnection):
     """连接时用指定 IP，但 Host/SNI 仍用原域名（等价 curl --resolve）。"""
@@ -127,18 +142,18 @@ def looks_like_media(status, ct, body):
 def finish(status, body, ct, final_url, referer=None, pin_ip=None):
     """按端到端口径给出结论。"""
     if status != 200:
-        return status, (body[:120].decode("utf-8", "replace") if body else ""), ct, False
+        return status, safe_text(body), ct, False
     if is_hls(body):
         seg = first_segment(body, final_url)
         if not seg:
             return status, "HLS 列表里没有分片", ct, False
         s2, b2, c2, _ = raw_get(seg, referer=referer, pin_ip=pin_ip, limit=2048)
         if s2 != 200 or not b2:
-            return s2, "分片取不到 %s" % (b2[:60].decode("utf-8", "replace") if b2 else ""), ct, False
+            return s2, "分片取不到 %s" % safe_text(b2, 60), ct, False
         return status, "HLS + 分片 OK", ct, True
     if looks_like_media(status, ct, body):
         return status, "直连媒体流 OK (%s)" % ct[:40], ct, True
-    return status, "正文不像流: %s" % body[:60].decode("utf-8", "replace"), ct, False
+    return status, "正文不像流: %s" % safe_text(body, 60), ct, False
 
 
 def probe(url, referer=None):
