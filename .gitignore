@@ -11,3 +11,4 @@ captures/
 *.aab
 *.class
 __pycache__/
+_push*.json
