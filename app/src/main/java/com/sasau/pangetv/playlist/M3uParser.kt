@@ -49,6 +49,10 @@ object M3uParser {
             when {
                 line.startsWith("#EXTINF:") -> {
                     flush()
+                    // 新频道开始：referer 归零。
+                    // 否则「上一个频道的 #EXTVLCOPT」会串到这一个频道头上，
+                    // 导致该带 Referer 的频道拿错 Referer、CDN 直接 403。
+                    referer = null
                     val payload = line.substringAfter("#EXTINF:")
                     val comma = payload.lastIndexOf(',')
                     if (comma >= 0) {
