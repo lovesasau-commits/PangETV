@@ -248,7 +248,6 @@ http://198.204.228.26/live/wxtyhd.m3u8
 http://121.199.48.54/live1/jsbv2b.m3u8?id=wxtyhd&usign=tWeJljt8RIFUfusT49be_A
 http://121.199.48.54/live1/jsbv1.m3u8?id=wxtyhd&usign=tWeJljt8RIFUfusT49be_A
 http://38.75.136.137:82/live2/shkk.m3u8?id=wxtyhd&usign=tWeJljt8RIFUfusT49be_A
-mitv://generationnexxxt.com:19806/d75057c993f84e7c86f94e8f1e56ad24
 http://zteres.sn.chinamobile.com:6060/000000001000/2000000002000000007/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000007&livemode=1&stbId=3
 #EXTINF:-1 tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="常用",咪咕 劲爆体育
 http://183.237.95.108:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -260,10 +259,9 @@ http://121.199.48.54/live1/jsbv2b.m3u8?id=jbtyhd&usign=tWeJljt8RIFUfusT49be_A
 http://121.199.48.54/live1/jsbv1.m3u8?id=jbtyhd&usign=tWeJljt8RIFUfusT49be_A
 #EXTINF:-1 tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/魅力足球.png" group-title="常用",咪咕 魅力足球
 http://1.192.243.163:8188/rtp/239.16.20.113:11130
-http://dassby.qqff.top:99/live/快乐垂钓/index.m3u8
+http://dassby.qqff.top:99/live/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93/index.m3u8
 http://171.8.138.124:8800/rtp/239.16.20.113:11130
 http://8.138.7.223/tv/migu3.php?id=mlzq
-mitv://generationnexxxt.com:19806/ca7a1a18635e453a9a77e5fd5d425e89
 #EXTINF:-1 tvg-logo="https://live.fanmingming.com/tv/咪咕视频.png" group-title="常用",咪咕 全民热练
 http://gslbserv.itv.cmvideo.cn/3000000020000031315/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000031315&livemode=1&stbId=YanG-1989
 #EXTINF:-1 tvg-id="睛彩竞技" tvg-logo="https://iptv.yang-1989.xyz/logo/睛彩竞技.webp" group-title="常用",咪咕 睛彩竞技
@@ -289,7 +287,7 @@ http://121.199.48.54/live1/jsbv1.m3u8?id=jclq&usign=tWeJljt8RIFUfusT49be_A
 #EXTINF:-1 tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/游戏风云.png" group-title="常用",咪咕 游戏风云
 http://1.192.243.163:8188/rtp/239.16.20.112:11120
 http://121.199.48.54/live1/jsbv1.m3u8?id=yxfyhd&usign=jCw-MkWk9oF-fhwQoml3pQ
-http://dassby.qqff.top:99/live/游戏风云/index.m3u8
+http://dassby.qqff.top:99/live/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91/index.m3u8
 http://121.199.48.54/live1/jsbv2b.m3u8?id=yxfyhd&usign=jCw-MkWk9oF-fhwQoml3pQ
 http://8.138.7.223/tv/migu3.php?id=yxfy
 http://171.119.204.225:6000/rtp/226.0.2.78:8536
@@ -361,11 +359,11 @@ https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/pl
 https://amdlive-ch03-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 https://freem3u.xyz/api/live/play.m3u8?vid=111
 #EXTINF:-1 tvg-id="TVChosun.kr" group-title="常用",TV Chosun
-http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
 #EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv
+http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
 #EXTINF:-1 tvg-id="TVChosun2.kr" group-title="常用",TV Chosun 2
-http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
 #EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on2.cstv
+http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
 #EXTINF:-1 tvg-id="TBSTV.kr" group-title="常用",TBS Seoul
 https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="GCN.kr" group-title="常用",GCN24 Korean
@@ -472,7 +470,6 @@ http://198.204.228.26/live/wxtyhd.m3u8
 http://121.199.48.54/live1/jsbv2b.m3u8?id=wxtyhd&usign=tWeJljt8RIFUfusT49be_A
 http://121.199.48.54/live1/jsbv1.m3u8?id=wxtyhd&usign=tWeJljt8RIFUfusT49be_A
 http://38.75.136.137:82/live2/shkk.m3u8?id=wxtyhd&usign=tWeJljt8RIFUfusT49be_A
-mitv://generationnexxxt.com:19806/d75057c993f84e7c86f94e8f1e56ad24
 http://zteres.sn.chinamobile.com:6060/000000001000/2000000002000000007/1.m3u8?channel-id=hnbblive&Contentid=2000000002000000007&livemode=1&stbId=3
 #EXTINF:-1 tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/劲爆体育.png" group-title="咪咕体育",咪咕 劲爆体育
 http://183.237.95.108:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -501,28 +498,15 @@ http://120.198.95.220:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&down=1
 http://120.238.94.82:9901/tsfile/live/1012_1.m3u8
 #EXTINF:-1 tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/足球频道.png" group-title="咪咕体育",咪咕 足球频道
 https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8
-#EXTINF:-1 tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/辽宁体育.png" group-title="咪咕体育",辽宁体育
-http://120.76.248.139/live/bfgd/4200000611.m3u8
-http://119.29.233.26:1234/962067526
-http://dassby.qqff.top:99/live/辽宁体育/index.m3u8
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lnty&usign=jCw-MkWk9oF-fhwQoml3pQ
-http://121.199.48.54/live1/jsbv1.m3u8?id=lnty&usign=jCw-MkWk9oF-fhwQoml3pQ
-http://119.29.233.26:1234/962067526#,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnty
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lnty3m&usign=tWeJljt8RIFUfusT49be_A
-http://121.199.48.54/live1/jsbv2b.m3u8?id=lnty&usign=tWeJljt8RIFUfusT49be_A
-http://121.199.48.54/live1/jsbv1.m3u8?id=lnty3m&usign=tWeJljt8RIFUfusT49be_A
-http://121.199.48.54/live1/jsbv1.m3u8?id=lnty&usign=tWeJljt8RIFUfusT49be_A
-kdsvod://rtmphtml://http://v.91kds.com/b7/lnbdy.m3u8?id=lnty&usign=tWeJljt8RIFUfusT49be_A
 #EXTINF:-1 tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/魅力足球.png" group-title="咪咕体育",咪咕 魅力足球
 http://1.192.243.163:8188/rtp/239.16.20.113:11130
-http://dassby.qqff.top:99/live/快乐垂钓/index.m3u8
+http://dassby.qqff.top:99/live/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93/index.m3u8
 http://171.8.138.124:8800/rtp/239.16.20.113:11130
 http://8.138.7.223/tv/migu3.php?id=mlzq
-mitv://generationnexxxt.com:19806/ca7a1a18635e453a9a77e5fd5d425e89
 #EXTINF:-1 tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/游戏风云.png" group-title="咪咕体育",咪咕 游戏风云
 http://1.192.243.163:8188/rtp/239.16.20.112:11120
 http://121.199.48.54/live1/jsbv1.m3u8?id=yxfyhd&usign=jCw-MkWk9oF-fhwQoml3pQ
-http://dassby.qqff.top:99/live/游戏风云/index.m3u8
+http://dassby.qqff.top:99/live/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91/index.m3u8
 http://121.199.48.54/live1/jsbv2b.m3u8?id=yxfyhd&usign=jCw-MkWk9oF-fhwQoml3pQ
 http://8.138.7.223/tv/migu3.php?id=yxfy
 http://171.119.204.225:6000/rtp/226.0.2.78:8536
@@ -1647,7 +1631,7 @@ http://36.136.38.87:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 http://sagrad.org:8181/3m1080p/snnl.m3u8
 http://175.24.134.198:1234/956904896
 http://120.76.248.139/live/bfgd/4200000122.m3u8
-http://8.138.7.223/【公众号：榴芒电视】/农林卫视.m3u8
+http://8.138.7.223/%E3%80%90%E5%85%AC%E4%BC%97%E5%8F%B7%EF%BC%9A%E6%A6%B4%E8%8A%92%E7%94%B5%E8%A7%86%E3%80%91/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.m3u8
 http://www.zknowl.com:1234/956904896
 http://119.29.233.26:1234/956904896
 http://222.90.21.30:9901/hls/66/index.m3u8
@@ -1680,7 +1664,6 @@ http://xch819.cn:7788/849119120
 #EXTINF:-1 tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/星空卫视.png" group-title="中国新闻",星空卫视
 http://jy.bhzz.today:2026/YY1/WMHS.php?id=bc420cf8383e85e2&t=646561327491237044&line=0&token=xxx
 https://cdn.iptv8k.top/dl/jrys.php?id=21&time=20240926215313&ip=111.229.253.40
-mitv://generationnexxxt.com:19806/0b87528420394614b1016123ff4fda4c
 
 #EXTGRP:韩国新闻
 #EXTINF:-1 tvg-id="ArirangTV.kr" group-title="韩国新闻",Arirang TV
@@ -1730,11 +1713,11 @@ http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="TBSTV.kr" group-title="韩国新闻",TBS Seoul
 https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVChosun.kr" group-title="韩国新闻",TV Chosun
-http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
 #EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on.cstv
+http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8
 #EXTINF:-1 tvg-id="TVChosun2.kr" group-title="韩国新闻",TV Chosun 2
-http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
 #EXTVLCOPT:http-referrer=http://broadcast.tvchosun.com/onair/on2.cstv
+http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8
 #EXTINF:-1 tvg-id="GCN.kr@SD" tvg-logo="https://i.imgur.com/yzwtMOC.png" group-title="韩国新闻",GCN
 http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="NBS.kr@SD" tvg-logo="https://i.imgur.com/pOSroOE.png" group-title="韩国新闻",NBS
@@ -1806,13 +1789,13 @@ https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/pl
 #EXTINF:-1 tvg-id="CartoonNetwork.jp@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="国际频道",日 Cartoon Network (Japan)
 http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
 #EXTINF:-1 tvg-id="CGNTVJapan.jp@SD" tvg-logo="https://i.imgur.com/5LNZeVq.png" group-title="国际频道",日 CGNTV Japan
-https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
 #EXTVLCOPT:http-referrer=http://japan.cgntv.net/HD_player_jp.html
+https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8
 #EXTINF:-1 tvg-id="DisneyChannel.jp@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="国际频道",日 Disney Channel (Japan)
 http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
 #EXTINF:-1 tvg-id="FujiTV.jp@JOCXDTV" tvg-logo="https://i.imgur.com/sEWDmMD.png" group-title="国际频道",日 Fuji TV
-https://fujitv4.mov3.co/hls/fujitv.m3u8
 #EXTVLCOPT:http-referrer=https://mov3.co/
+https://fujitv4.mov3.co/hls/fujitv.m3u8
 #EXTINF:-1 tvg-id="GSTV.jp@SD" tvg-logo="https://i.imgur.com/ECnVG5I.png" group-title="国际频道",日 GSTV
 https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)
 #EXTINF:-1 tvg-id="MTV.jp@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="国际频道",日 MTV (Japan)
@@ -1820,13 +1803,13 @@ http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
 #EXTINF:-1 tvg-id="NHKGeneralTV.jp@JOJGDTV" tvg-logo="https://i.imgur.com/fAZ2BEZ.png" group-title="国际频道",日 NHK General TV JOJG-DTV
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
 #EXTINF:-1 tvg-id="NipponTV.jp@JOAXDTV" tvg-logo="https://i.imgur.com/IxD8V5X.png" group-title="国际频道",日 Nippon TV
-https://ntv5.mov3.co/hls/ntv.m3u8
 #EXTVLCOPT:http-referrer=https://mov3.co/
+https://ntv5.mov3.co/hls/ntv.m3u8
 #EXTINF:-1 tvg-id="SakuranboTV.jp@JOCYDTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg" group-title="国际频道",日 Sakuranbo TV
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
 #EXTINF:-1 tvg-id="TVAsahi.jp@JOEXDTV" tvg-logo="https://i.imgur.com/YCqB5Kj.png" group-title="国际频道",日 TV Asahi
-https://tvasahi.mov3.co/hls/tvasahi.m3u8
 #EXTVLCOPT:http-referrer=https://mov3.co/
+https://tvasahi.mov3.co/hls/tvasahi.m3u8
 #EXTINF:-1 tvg-id="TVUYamagata.jp@JOWIDTV" tvg-logo="https://i.imgur.com/9yZe76d.png" group-title="国际频道",日 TV-U Yamagata
 https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8
 #EXTINF:-1 tvg-id="Weathernews.jp@SD" tvg-logo="https://i.imgur.com/A8uRSTS.png" group-title="国际频道",日 Weathernews
