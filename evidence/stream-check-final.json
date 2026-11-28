@@ -1,0 +1,5621 @@
+[
+ {
+  "group": "韩国电台",
+  "name": "Arirang FM",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "Arirang Radio",
+  "tvg_id": "ArirangRadio.kr",
+  "ok": true,
+  "used": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "Arirang TV",
+  "tvg_id": "ArirangTV.kr",
+  "ok": true,
+  "used": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "Arirang TV HD",
+  "tvg_id": "ArirangTV.kr@HD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=111",
+    "status": 0,
+    "head": "TimeoutError: The read operation timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "Arirang TV UN",
+  "tvg_id": "ArirangUN.kr",
+  "ok": true,
+  "used": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "BBS Buddhist Broadcasting",
+  "tvg_id": "BBSTV.kr",
+  "ok": true,
+  "used": "http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "BOX : K-POP 케이팝",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://play.streamafrica.net/kpopradio",
+  "attempts": [
+   {
+    "url": "https://play.streamafrica.net/kpopradio",
+    "status": 200,
+    "head": "直连媒体流 OK (audio/mpeg)",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "BTN TV",
+  "tvg_id": "BTNTV.kr",
+  "ok": true,
+  "used": "https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "Big B Radio - Kpop",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://antares.dribbcast.com/proxy/kpop?mp=/s",
+  "attempts": [
+   {
+    "url": "https://antares.dribbcast.com/proxy/kpop?mp=/s",
+    "status": 200,
+    "head": "直连媒体流 OK (audio/aacp)",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "Buddhist Broadcasting System TV",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "Buddhist True Network TV",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://btn.nowcdn.co.kr/btn/btnlive01/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://btn.nowcdn.co.kr/btn/btnlive01/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "CBS Music FM",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://serpent0.duckdns.org:8088/cbsfm.pls",
+    "status": 0,
+    "head": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "CBS Music FM Radio",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://aac.cbs.co.kr:1935/cbs939/_definst_/cbs939.stream/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "CBS 표쥰 FM 98.1MHz",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://aac.cbs.co.kr/cbs981/_definst_/cbs981.stream/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-1 综合",
+  "tvg_id": "CCTV1",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-10 科教",
+  "tvg_id": "CCTV10",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqpub/cctv10hd.m3u8?auth=testpub",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv10hd.m3u8?auth=testpub",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-11 戏曲",
+  "tvg_id": "CCTV11",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-12 社会与法",
+  "tvg_id": "CCTV12",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-13 新闻",
+  "tvg_id": "CCTV13",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009",
+  "attempts": [
+   {
+    "url": "https://10.fast.hidns.vip/163189/cctv13/",
+    "status": 0,
+    "head": "分片取不到 TimeoutError: The read operation timed out",
+    "ok": false
+   },
+   {
+    "url": "http://58.248.112.205:8006/GD_CUCC/G_CCTV-13-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHeUi4Thb7vkXG9wotcNmK%2FSVHtMQrYKMhXfF9Bgs%2FQgY&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
+    "status": 404,
+    "head": "",
+    "ok": false
+   },
+   {
+    "url": "http://jxcbn.ws-cdn.gitv.tv/hls/CCTV13HD/index.m3u8?gMac=unknown&livodToken=f4be577234c226bfecf00f96b626bcca106a9d4eaeeaae331b860678bd3f60e7_1720508191_604800&fromCDN=ws",
+    "status": 403,
+    "head": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\t\t<meta ",
+    "ok": false
+   },
+   {
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226537/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   },
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqca/cctv13hd.m3u8?auth=test20251009",
+    "status": 200,
+    "head": "正文不像流: sign error",
+    "ok": false
+   },
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqca/ybwshd.m3u8?auth=test20251009",
+    "status": 200,
+    "head": "正文不像流: sign error",
+    "ok": false
+   },
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqca/hubwshd.m3u8?auth=test20251009",
+    "status": 200,
+    "head": "正文不像流: sign error",
+    "ok": false
+   },
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-14 少儿",
+  "tvg_id": "CCTV14",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-15 音乐",
+  "tvg_id": "CCTV15",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "CCTV-16 奥林匹克",
+  "tvg_id": "CCTV16",
+  "ok": true,
+  "used": "http://74.91.26.218:82/live/cctv16hd.m3u8",
+  "attempts": [
+   {
+    "url": "http://74.91.26.218:82/live/cctv16hd.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-17 农业农村",
+  "tvg_id": "CCTV17",
+  "ok": true,
+  "used": "https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+  "attempts": [
+   {
+    "url": "https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "status": 200,
+    "head": "直连媒体流 OK (video/mp4)",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-2 财经",
+  "tvg_id": "CCTV2",
+  "ok": true,
+  "used": "http://192.151.150.154/live/cctv2hd.m3u8",
+  "attempts": [
+   {
+    "url": "http://192.151.150.154/live/cctv2hd.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-3 综艺",
+  "tvg_id": "CCTV3",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-4 中文国际",
+  "tvg_id": "CCTV4",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqpub/cctv4hd.m3u8?auth=testpub",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv4hd.m3u8?auth=testpub",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-4K 超高清",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://107.150.52.50:82/live/cctv4k.m3u8",
+  "attempts": [
+   {
+    "url": "http://107.150.52.50:82/live/cctv4k.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "CCTV-5 体育",
+  "tvg_id": "CCTV5",
+  "ok": true,
+  "used": "http://74.91.26.218:82/live/cctv5hd.m3u8",
+  "attempts": [
+   {
+    "url": "http://74.91.26.218:82/live/cctv5hd.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "CCTV-5+ 体育赛事",
+  "tvg_id": "CCTV5+",
+  "ok": true,
+  "used": "http://74.91.26.218:82/live/cctv5p.m3u8",
+  "attempts": [
+   {
+    "url": "http://74.91.26.218:82/live/cctv5p.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-6 电影",
+  "tvg_id": "CCTV6",
+  "ok": true,
+  "used": "https://piccpndali.v.myalicdn.com/audio/cctv6_2.m3u8",
+  "attempts": [
+   {
+    "url": "https://piccpndali.v.myalicdn.com/audio/cctv6_2.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-7 国防军事",
+  "tvg_id": "CCTV7",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqbv/cctv7hd.m3u8?auth=test20251009",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv7hd.m3u8?auth=test20251009",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-8 电视剧",
+  "tvg_id": "CCTV8",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqbv/cctv8hd.m3u8?auth=test20251009",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv8hd.m3u8?auth=test20251009",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-8K 超高清",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://107.150.52.50:82/live/cctv8k.m3u8",
+  "attempts": [
+   {
+    "url": "http://107.150.52.50:82/live/cctv8k.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CCTV-9 纪录",
+  "tvg_id": "CCTV9",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqpub/cctv9hd.m3u8?auth=testpub",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv9hd.m3u8?auth=testpub",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CETV-1",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CETV-2",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://175.24.134.198:1234/923287211",
+  "attempts": [
+   {
+    "url": "http://175.24.134.198:1234/923287211",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CETV-3",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://192.151.150.154/live/cetv3.m3u8",
+  "attempts": [
+   {
+    "url": "http://192.151.150.154/live/cetv3.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "CETV-4",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://175.24.134.198:1234/923287339",
+  "attempts": [
+   {
+    "url": "http://175.24.134.198:1234/923287339",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "CGNTV",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "CJ OnStyle",
+  "tvg_id": "CJOnStyle.kr",
+  "ok": true,
+  "used": "https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "CJ OnStyle Plus",
+  "tvg_id": "CJOnStylePlus.kr",
+  "ok": true,
+  "used": "https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "CPBC TV",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://onair1.cpbc.co.kr:1935/tv/mp4:live720/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://onair1.cpbc.co.kr:1935/tv/mp4:live720/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "CTS기독교TV",
+  "tvg_id": "CTSTV.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://d34t5yjz1ooymj.cloudfront.net/out/v1/875039d5eba0478fa8375a06b3aa5a37/index.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "Channel A",
+  "tvg_id": "ChannelA.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://channelalive.ktcdn.co.kr/chalivepc/_definst_/atv2/playlist.m3u8",
+    "status": 403,
+    "head": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>KTCDN3.0",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "EBS 1",
+  "tvg_id": "EBS1TV.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://ebsonair.ebs.co.kr/ebs1familypc/familypc1m/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   },
+   {
+    "url": "https://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "EBS 2",
+  "tvg_id": "EBS2TV.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "EBS E",
+  "tvg_id": "EBSEnglish.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "EBS FM Radio",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://ebsonair.flive.skcdn.com/fmradiofamilypc/familypc1m/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "EBS TV-1",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://ebsonair.ebs.co.kr/groundwavefamilypc/familypc1m/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "EBS TV-2",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "EBS TV-Kids",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://ebsonairios.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://ebsonairios.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "EBS TV-Plus 2",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://ebsonairios.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://ebsonairios.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "EBS TV-e",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "EBS TV-i",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://ebsonairios.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://ebsonairios.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "EBS i Radio",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://new_iradio.ebs.co.kr/iradio/iradiolive_m4a/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "EBS kids",
+  "tvg_id": "EBSKids.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "EBS+ 1",
+  "tvg_id": "EBSPlus1.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "EBS+ 2",
+  "tvg_id": "EBSPlus2.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "FGTV",
+  "tvg_id": "FGTV.kr",
+  "ok": true,
+  "used": "https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "FM 95.1 TBS fm",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://58.234.158.60:1935/fmlive/myStream/playlist.m3u8",
+    "status": 404,
+    "head": "",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "Fred Film Radio(한국어)",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://s10.webradio-hosting.com/proxy/fredradiokr/stream",
+  "attempts": [
+   {
+    "url": "https://s10.webradio-hosting.com/proxy/fredradiokr/stream",
+    "status": 200,
+    "head": "直连媒体流 OK (audio/mpeg)",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "GCN",
+  "tvg_id": "GCN.kr@SD",
+  "ok": true,
+  "used": "http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "GCN24 Korean",
+  "tvg_id": "GCN.kr",
+  "ok": true,
+  "used": "http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "GoodTV",
+  "tvg_id": "GoodTV.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://mobliestream.c3tv.com:1935/live/goodtv.sdp/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "GugakFM",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/chunklist_w253831608.m3u8",
+  "attempts": [
+   {
+    "url": "https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/chunklist_w253831608.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "Gwangju Foreign Language Network 98.7 - English",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://218.157.19.198:8000/",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "Happyday Newage Radio EZ",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://inewage.com/listen.pls",
+    "status": 403,
+    "head": "<!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "JTV 매직FM",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://61ff3340258d2.streamlock.net/jtv_radio/myStream/chunklist_w111659793.m3u8",
+  "attempts": [
+   {
+    "url": "https://61ff3340258d2.streamlock.net/jtv_radio/myStream/chunklist_w111659793.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "Job Plus TV (한국직업방송)",
+  "tvg_id": "JobplusTV.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://live.worktv.or.kr:1935/live/wowtvlive1.sdp/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   },
+   {
+    "url": "https://live.jobplustv.or.kr/live/wowtvlive1.sdp/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "KBS 1 UHD",
+  "tvg_id": "KBS1TV.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://202.60.106.14:8080/200/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   },
+   {
+    "url": "http://202.60.106.14:21585/200/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "KBS 1R",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://serpent0.duckdns.org:8088/kbs1radio.pls",
+    "status": 0,
+    "head": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "KBS 1Radio",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://serpent0.duckdns.org:8088/kbs2radio.pls",
+    "status": 0,
+    "head": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "KBS Classic FM",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://serpent0.duckdns.org:8088/kbsfm.pls",
+    "status": 0,
+    "head": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "KBS Cool FM",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://serpent0.duckdns.org:8088/kbs2fm.pls",
+    "status": 0,
+    "head": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "KBS Drama",
+  "tvg_id": "KBSDrama.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://mytv.dothome.co.kr/ch/catv/2.php",
+    "status": 200,
+    "head": "正文不像流: ",
+    "ok": false
+   },
+   {
+    "url": "https://code.vthanhtivi.pw/getlink/kbs/N91/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "KBS Joy",
+  "tvg_id": "KBSJoy.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://mytv.dothome.co.kr/ch/catv/3.php",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   },
+   {
+    "url": "https://code.vthanhtivi.pw/getlink/kbs/N92/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "KBS Kids",
+  "tvg_id": "KBSKids.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://code.vthanhtivi.pw/getlink/kbs/N96/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "KBS Life",
+  "tvg_id": "KBSLife.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://mytv.dothome.co.kr/ch/catv/5.php",
+    "status": 200,
+    "head": "正文不像流: ",
+    "ok": false
+   },
+   {
+    "url": "https://code.vthanhtivi.pw/getlink/kbs/N93/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "KBS LiveCam DokDo",
+  "tvg_id": "KBSLiveCamDokDo.kr",
+  "ok": true,
+  "used": "http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "KBS News D",
+  "tvg_id": "KBSNewsD.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://code.vthanhtivi.pw/getlink/kbs/81/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "KBS Story",
+  "tvg_id": "KBSStory.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://mytv.dothome.co.kr/ch/catv/4.php",
+    "status": 200,
+    "head": "正文不像流: ",
+    "ok": false
+   },
+   {
+    "url": "https://code.vthanhtivi.pw/getlink/kbs/N94/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "KBS World",
+  "tvg_id": "KBSWorld.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://kbsworld-ott.akamaized.net/hls/live/2002341/kbsworld/master.m3u8",
+    "status": 400,
+    "head": "<HTML><HEAD>\n<TITLE>Invalid URL</TITLE>\n</HEAD><BODY>\n<H1>Invalid URL</H1>\nThe requested URL \"&#91;no&#32;URL&#93;\", is ",
+    "ok": false
+   },
+   {
+    "url": "https://wms4-kortv.akamaized.net/a_live/63719963/smil:20ch011.smil/playlist.m3u8",
+    "status": 404,
+    "head": "",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "KBS1",
+  "tvg_id": "HLKADTV.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://code.vthanhtivi.pw/getlink/kbs/11/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "KBS2",
+  "tvg_id": "KBS2TV.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://code.vthanhtivi.pw/getlink/kbs/12/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "KNN부산 Power FM",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://211.220.195.200:1935/live/mp4:KnnRadio1FM.sdp/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "Korea TV",
+  "tvg_id": "KTV.kr",
+  "ok": true,
+  "used": "https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://hlive.ktv.go.kr/live/klive_h.stream/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "Korea Work TV",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://live.worktv.or.kr:1935/live/wowtvlive1.sdp/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "Listen.moe (K-Pop)",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://listen.moe/kpop/fallback",
+  "attempts": [
+   {
+    "url": "https://listen.moe/kpop/fallback",
+    "status": 200,
+    "head": "直连媒体流 OK (audio/mpeg)",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "Listen.moe Kpop",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://listen.moe/kpop/stream",
+  "attempts": [
+   {
+    "url": "https://listen.moe/kpop/stream",
+    "status": 200,
+    "head": "直连媒体流 OK (audio/ogg)",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "MBC Andong (안동 MBC)",
+  "tvg_id": "HLAWDTV.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://andong.webcasting.co.kr/live/mbc/playlist.m3u8",
+    "status": 404,
+    "head": "分片取不到 ",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "MBC Chungbuk (MBC 충북)",
+  "tvg_id": "HLAODTV.kr",
+  "ok": true,
+  "used": "http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://211.33.246.4:32954/cj_live/myStream.sdp/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "MBC Drama",
+  "tvg_id": "MBCDrama.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://mytv.dothome.co.kr/ch/catv/26.php",
+    "status": 200,
+    "head": "正文不像流: ",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "MBC FM",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://serpent0.duckdns.org:8088/mbcsfm.pls",
+    "status": 0,
+    "head": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "MBC FM4U",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://serpent0.duckdns.org:8088/mbcfm.pls",
+    "status": 0,
+    "head": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "MBC Net",
+  "tvg_id": "MBCNet.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://mytv.dothome.co.kr/ch/catv/28.php",
+    "status": 200,
+    "head": "正文不像流: ",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "MBC충북 FM4U",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8",
+  "attempts": [
+   {
+    "url": "http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "MBC충북 표준FM",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://211.33.246.4:32954/radio_stfm/myStream.sdp/chunklist_w392819215.m3u8",
+  "attempts": [
+   {
+    "url": "http://211.33.246.4:32954/radio_stfm/myStream.sdp/chunklist_w392819215.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "MNB World",
+  "tvg_id": "MNBWorld.mn@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://cdn4.skygo.mn/live/disk1/MNB_World/DASH-FTA/MNB_World.mpd",
+    "status": 200,
+    "head": "正文不像流: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<MPD xmlns=\"urn:mpeg:",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "MTN",
+  "tvg_id": "MTN.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://183.110.27.87/mtnlive/720/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "NBS",
+  "tvg_id": "NBS.kr@SD",
+  "ok": true,
+  "used": "https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "NBS Korea Agricultural Broadcasting",
+  "tvg_id": "NBS.kr",
+  "ok": true,
+  "used": "https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "NHTV",
+  "tvg_id": "NHTV.kr",
+  "ok": true,
+  "used": "http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "National Assembly TV",
+  "tvg_id": "NationalAssemblyTV.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://github.com/BellezaEmporium/IPTV_Exception/raw/master/channels/kr/natv.m3u8",
+    "status": 404,
+    "head": "\n\n\n\n\n\n\n\n<!DOCTYPE html>\n<html\n  lang=\"en\"\n  \n  data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\"\n  ",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "OCN",
+  "tvg_id": "OCN.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://202.60.106.14:8080/207/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   },
+   {
+    "url": "http://202.60.106.14:21585/207/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "OUN",
+  "tvg_id": "OUN.kr",
+  "ok": true,
+  "used": "https://live.knou.ac.kr/knou1/live1/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://live.knou.ac.kr/knou1/live1/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "Oldpop Cafe",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://cast.oldpopcafe.net:7080/",
+    "status": 0,
+    "head": "bad url",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "RTV",
+  "tvg_id": "RTV.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://rtv-stream2.a04f922e9e85c8d25ebfeae3dfd22a67.com/rtv/rtv.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "RUTC TV",
+  "tvg_id": "RUTCTV.kr",
+  "ok": true,
+  "used": "http://d26sxnc75smwvh.cloudfront.net/livehttporigin/rutclive_720p2.stream/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://d26sxnc75smwvh.cloudfront.net/livehttporigin/rutclive_720p2.stream/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "Radio Seoul",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://radio1.koreatimes.com/?DIST=TuneIn&TGT=TuneIn&maxServers=2&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzNzEyNjE0MywiaXNzIjoidGlzcnYifQ.ssVJ7H8C2H_IpmydNuCcKNV1I0UH93kqOAc_nsdqsOU",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "SBS CJB",
+  "tvg_id": "HLDRDTV.kr",
+  "ok": true,
+  "used": "http://1.222.207.80:1935/live/cjbtv/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://1.222.207.80:1935/live/cjbtv/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "SBS JTV",
+  "tvg_id": "HLDQDTV.kr",
+  "ok": true,
+  "used": "http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "SBS Love FM",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://serpent0.duckdns.org:8088/sbs2fm.pls",
+    "status": 0,
+    "head": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "SBS Power FM",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://serpent0.duckdns.org:8088/sbsfm.pls",
+    "status": 0,
+    "head": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "SBS 러브 FM-SBS 라디오",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://slive.ytn.co.kr:1935/live/fmlive_0624_1.sdp/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "SPOTV",
+  "tvg_id": "SPOTV.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://bcovlive-a.akamaihd.net/99545824f51f4c1592b35314c6ece3b0/ap-northeast-1/6271486521001/playlist.m3u8",
+    "status": 400,
+    "head": "<HTML><HEAD>\n<TITLE>Invalid URL</TITLE>\n</HEAD><BODY>\n<H1>Invalid URL</H1>\nThe requested URL \"&#91;no&#32;URL&#93;\", is ",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "SPOTV2",
+  "tvg_id": "SPOTV2.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://bcovlive-a.akamaihd.net/48eee16919834d3b97df1082a649bcfa/ap-northeast-1/6271486521001/playlist.m3u8",
+    "status": 400,
+    "head": "<HTML><HEAD>\n<TITLE>Invalid URL</TITLE>\n</HEAD><BODY>\n<H1>Invalid URL</H1>\nThe requested URL \"&#91;no&#32;URL&#93;\", is ",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "STB",
+  "tvg_id": "STB.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://606d65214d80f.streamlock.net/live-stb/_definst_/113988c056b574662480f93ea08de94888b475fb32f740d2449552e043298002/playlist.m3u8",
+    "status": 404,
+    "head": "",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "TBC Dream FM",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://221.157.125.239:1935/live/mp3:fmstream/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "TBN 교통방송",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://radio2.tbn.or.kr:1935/gyeongin/myStream/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://radio2.tbn.or.kr:1935/gyeongin/myStream/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "TBN 울산교통방송",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://radio2.tbn.or.kr:1935/ulsan/myStream/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://radio2.tbn.or.kr:1935/ulsan/myStream/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "TBS Seoul",
+  "tvg_id": "TBSTV.kr",
+  "ok": true,
+  "used": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "TBS TV",
+  "tvg_id": "TBSTV.kr@SD",
+  "ok": true,
+  "used": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "TJB 파워 FM (POWER FM)",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://1.245.74.5/radiolive/radio_64k/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "TV Chosun",
+  "tvg_id": "TVChosun.kr",
+  "ok": true,
+  "used": "http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "TV Chosun 2",
+  "tvg_id": "TVChosun2.kr",
+  "ok": true,
+  "used": "http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "WBC TV",
+  "tvg_id": "WBCTV.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://cdnlive179.smartucc.kr/smartlive/312/46324be24454bd98f785039457ac695d/playlist.m3u8",
+    "status": 404,
+    "head": "Not Found",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "WBS TV",
+  "tvg_id": "WBSTV.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://157.245.196.186/live/livestream.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "WBS 원음방송",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://141.164.60.206:8000/wbs-smok",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "YTN",
+  "tvg_id": "YTN.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://202.60.106.14:8080/214/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   },
+   {
+    "url": "http://202.60.106.14:21585/214/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "YTN 라디오",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://slive.ytn.co.kr:1935/live/_definst_/fmlive_0624_1.sdp/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "befm",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://befm905.live.smilecdn.com:1935/befm905_live/live/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://befm905.live.smilecdn.com:1935/befm905_live/live/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "cbs music",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://aac.cbs.co.kr/cbs939/_definst_/cbs939.stream/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "eTBS",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://58.234.158.60:1935/efmlive/myStream/playlist.m3u8",
+    "status": 404,
+    "head": "",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "ebs tune in",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://ebsonair.ebs.co.kr/fmradiofamilypc/familypc1m/playlist.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "gukak",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "tvN Asia (Indonesian Subtitle)",
+  "tvg_id": "tvN.kr",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://210.210.155.37/dr9445/h/h20/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国新闻",
+  "name": "tvN Movies (Indonesian Subtitle)",
+  "tvg_id": "tvNMoviesAsia.hk",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://210.210.155.37/dr9445/h/h21/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "三沙卫视",
+  "tvg_id": "三沙卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=ssws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=ssws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "东南卫视",
+  "tvg_id": "东南卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=dnws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=dnws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "东方卫视",
+  "tvg_id": "东方卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=dfws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=dfws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "云南卫视",
+  "tvg_id": "云南卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=ynws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=ynws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "兵团卫视",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=btws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=btws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "内蒙古卫视",
+  "tvg_id": "内蒙古卫视",
+  "ok": true,
+  "used": "https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=nmws",
+    "status": 0,
+    "head": "TimeoutError: The read operation timed out",
+    "ok": false
+   },
+   {
+    "url": "https://livestream-bt.nmtv.cn/nmtv/2314general.m3u8?txSecret=dc348a27bd36fe1bd63562af5e7269ea&txTime=771EF880",
+    "status": 403,
+    "head": "",
+    "ok": false
+   },
+   {
+    "url": "http://jxcbn.ws-cdn.gitv.tv/hls/NMGWS/index.m3u8?gMac=unknown&livodToken=a09588cc53538af6402a57be79ed9490f6cdcdaef12f38888e5a3365a7a4d7c1_1720508643_604800&fromCDN=ws",
+    "status": 403,
+    "head": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\t\t<meta ",
+    "ok": false
+   },
+   {
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225634/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   },
+   {
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226389/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   },
+   {
+    "url": "https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "status": 200,
+    "head": "直连媒体流 OK (video/mp4)",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "农林卫视",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://sagrad.org:8181/3m1080p/snnl.m3u8",
+  "attempts": [
+   {
+    "url": "http://sagrad.org:8181/3m1080p/snnl.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "北京卫视",
+  "tvg_id": "北京卫视",
+  "ok": true,
+  "used": "http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "南方卫视",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1",
+  "attempts": [
+   {
+    "url": "http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "厦门卫视",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=xmws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=xmws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "吉林卫视",
+  "tvg_id": "吉林卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=jlws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=jlws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 4K 台 1",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000005180&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000005180&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 4K 台 2",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000015686&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000015686&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 中国功夫",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225681/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 五星体育",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqpub/wxtyhd.m3u8?auth=testpub",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/wxtyhd.m3u8?auth=testpub",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 体育",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226398/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 全民热练",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/3000000020000031315/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000031315&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/3000000020000031315/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000031315&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 劲爆体育",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://183.237.95.108:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=0&authid=0",
+  "attempts": [
+   {
+    "url": "http://183.237.95.108:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=0&authid=0",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 哒啵赛事",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225675/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 武搏世界",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225680/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 游戏风云",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://1.192.243.163:8188/rtp/239.16.20.112:11120",
+  "attempts": [
+   {
+    "url": "http://1.192.243.163:8188/rtp/239.16.20.112:11120",
+    "status": 200,
+    "head": "直连媒体流 OK (application/octet-stream)",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 睛彩广场舞",
+  "tvg_id": "睛彩广场舞",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011523&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011523&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 睛彩竞技",
+  "tvg_id": "睛彩竞技",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 睛彩篮球",
+  "tvg_id": "睛彩篮球",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 睛彩青少",
+  "tvg_id": "睛彩少年",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011525&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011525&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 精品体育",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://epg.pw/stream/f7556eccd4ae06b0c2991fdc7a4f8388496559f728cc82459a8e50346040e226.m3u8",
+  "attempts": [
+   {
+    "url": "https://epg.pw/stream/f7556eccd4ae06b0c2991fdc7a4f8388496559f728cc82459a8e50346040e226.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 超级体育",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225715/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 足球频道",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8",
+  "attempts": [
+   {
+    "url": "https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "咪咕 魅力足球",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://1.192.243.163:8188/rtp/239.16.20.113:11130",
+  "attempts": [
+   {
+    "url": "http://1.192.243.163:8188/rtp/239.16.20.113:11130",
+    "status": 200,
+    "head": "直连媒体流 OK (application/octet-stream)",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 01（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000005308&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000005308&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 02（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000005969&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000005969&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 03（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000007218&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000007218&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 04（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn//index.m3u8?channel-id=FifastbLive&Contentid=3000000001000008001&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn//index.m3u8?channel-id=FifastbLive&Contentid=3000000001000008001&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 05（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000008176&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000008176&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 06（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000008379&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000008379&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 07（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000010129&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000010129&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 08（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000010948&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000010948&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 09（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000028638&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000028638&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 10（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000031494&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000031494&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 11（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000000097&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000000097&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 12（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000002019&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000002019&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 13（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000002809&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000002809&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 14（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000003915&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000003915&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 15（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000004193&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000004193&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 16（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000005837&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000005837&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 17（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000006077&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000006077&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 18（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000006658&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000006658&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 19（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000009788&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000009788&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 20（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000010833&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000010833&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 21（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000011297&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000011297&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 22（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000011518&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000011518&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 23（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000012558&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000012558&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 24（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000012616&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000012616&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 25（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000015470&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000015470&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 26（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000015560&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000015560&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 27（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000019839&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000019839&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 28（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000021904&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000021904&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 29（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000023434&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000023434&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 30（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000025380&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000025380&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 31（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000027691&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000027691&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 32（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011518&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011518&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 33（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011519&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011519&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 34（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011520&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011520&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 35（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011521&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011521&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "赛事",
+  "name": "咪咕赛事台 36（赛事轮播）",
+  "tvg_id": "咪咕体育",
+  "ok": true,
+  "used": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011522&livemode=1&stbId=YanG-1989",
+  "attempts": [
+   {
+    "url": "http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011522&livemode=1&stbId=YanG-1989",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "四川卫视",
+  "tvg_id": "四川卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=scws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=scws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "大湾区卫视",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "天津卫视",
+  "tvg_id": "天津卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=tjws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=tjws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "宁夏卫视",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+  "attempts": [
+   {
+    "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "status": 200,
+    "head": "直连媒体流 OK (video/mp4)",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "安多卫视",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://39.164.143.66:13994/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "attempts": [
+   {
+    "url": "http://39.164.143.66:13994/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "安徽卫视",
+  "tvg_id": "安徽卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=ahws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=ahws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "山东卫视",
+  "tvg_id": "山东卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=sdws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=sdws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "山西卫视",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=sxiws",
+    "status": 0,
+    "head": "TimeoutError: _ssl.c:993: The handshake operation timed out",
+    "ok": false
+   },
+   {
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225624/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   },
+   {
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226392/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   },
+   {
+    "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+    "status": 200,
+    "head": "直连媒体流 OK (video/mp4)",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "广东体育",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://r.jdshipin.com/LiYdg",
+  "attempts": [
+   {
+    "url": "http://r.jdshipin.com/LiYdg",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "广东卫视",
+  "tvg_id": "广东卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=gdws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=gdws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "广西卫视",
+  "tvg_id": "广西卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=gxws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=gxws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "康巴卫视",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://110.185.237.164:8888/hls/30/index.m3u8",
+  "attempts": [
+   {
+    "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "延边卫视",
+  "tvg_id": "延边卫视",
+  "ok": true,
+  "used": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+  "attempts": [
+   {
+    "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 3sat",
+  "tvg_id": "3sat.de@SD",
+  "ok": true,
+  "used": "https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 BR Fernsehen",
+  "tvg_id": "BRFernsehen.de@Nord",
+  "ok": true,
+  "used": "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8",
+  "attempts": [
+   {
+    "url": "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 Cartoon Network CEE Germany",
+  "tvg_id": "CartoonNetworkCEE.uk@Germany",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://94.130.48.67:8042/stream/109/index.m3u8",
+    "status": 403,
+    "head": "",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 DAZN 1 Germany",
+  "tvg_id": "DAZN1.uk@Germany",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://45.142.104.86/stream/25/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 DMAX (Germany)",
+  "tvg_id": "DMAX.de@SD",
+  "ok": true,
+  "used": "https://s6.hopslan.com/dmaxX/index.m3u8",
+  "attempts": [
+   {
+    "url": "https://s6.hopslan.com/dmaxX/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 Eurosport 1 Germany",
+  "tvg_id": "Eurosport1.fr@Germany",
+  "ok": true,
+  "used": "http://90.183.52.46:4000/play/a06v/index.m3u8",
+  "attempts": [
+   {
+    "url": "http://90.183.52.46:4000/play/a06v/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 Eurosport 2 Germany",
+  "tvg_id": "Eurosport2.fr@Germany",
+  "ok": true,
+  "used": "http://46.244.99.71:8181/stream/74/index.m3u8",
+  "attempts": [
+   {
+    "url": "http://46.244.99.71:8181/stream/74/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 KiKA",
+  "tvg_id": "KiKA.de@SD",
+  "ok": true,
+  "used": "https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8",
+    "status": 0,
+    "head": "分片取不到 RemoteDisconnected: Remote end closed connection without res",
+    "ok": false
+   },
+   {
+    "url": "https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 MDR Fernsehen",
+  "tvg_id": "MDRFernsehen.de@Sachsen",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://mdrtvsnhls.akamaized.net/hls/live/2016928/mdrtvsn/index.m3u8",
+    "status": 403,
+    "head": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"ht",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 NDR Fernsehen",
+  "tvg_id": "NDRFernsehen.de@Hamburg",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 Nickelodeon (Germany)",
+  "tvg_id": "Nickelodeon.de@SD",
+  "ok": true,
+  "used": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
+  "attempts": [
+   {
+    "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 ProSieben",
+  "tvg_id": "ProSieben.de@SD",
+  "ok": true,
+  "used": "https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 RTL (Germany)",
+  "tvg_id": "RTL.de@SD",
+  "ok": true,
+  "used": "https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 RTL Zwei",
+  "tvg_id": "RTLZwei.de@SD",
+  "ok": true,
+  "used": "https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 SAT.1 Gold",
+  "tvg_id": "SAT1Gold.de@SD",
+  "ok": true,
+  "used": "https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 Sky Sport News",
+  "tvg_id": "SkySportNews.de@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://94.130.48.67:8042/stream/49/index.m3u8",
+    "status": 403,
+    "head": "",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 TELE 5",
+  "tvg_id": "TELE5.de@SD",
+  "ok": true,
+  "used": "https://s6.hopslan.com/tele5X/index.m3u8",
+  "attempts": [
+   {
+    "url": "https://s6.hopslan.com/tele5X/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 VOX",
+  "tvg_id": "VOX.de@SD",
+  "ok": true,
+  "used": "https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 ZDF",
+  "tvg_id": "ZDF.de@SD",
+  "ok": true,
+  "used": "https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 arte (Germany)",
+  "tvg_id": "arte.de@SD",
+  "ok": true,
+  "used": "https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 hr-fernsehen",
+  "tvg_id": "hrfernsehen.de@SD",
+  "ok": true,
+  "used": "https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8",
+  "attempts": [
+   {
+    "url": "https://hrhls.akamaized.net/hls/live/2024525/hrhls/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 kabel eins",
+  "tvg_id": "kabeleins.de@SD",
+  "ok": true,
+  "used": "https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 n-tv",
+  "tvg_id": "ntv.de@SD",
+  "ok": true,
+  "used": "https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "德 rbb Fernsehen",
+  "tvg_id": "rbbFernsehen.de@SD",
+  "ok": true,
+  "used": "https://dash2.antik.sk/live/test_rbb_tizen/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://dash2.antik.sk/live/test_rbb_tizen/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "新疆卫视",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=xjws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=xjws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "日 CGNTV Japan",
+  "tvg_id": "CGNTVJapan.jp@SD",
+  "ok": true,
+  "used": "https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8",
+  "attempts": [
+   {
+    "url": "https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "日 Cartoon Network (Japan)",
+  "tvg_id": "CartoonNetwork.jp@HD",
+  "ok": true,
+  "used": "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun",
+  "attempts": [
+   {
+    "url": "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "日 Disney Channel (Japan)",
+  "tvg_id": "DisneyChannel.jp@SD",
+  "ok": true,
+  "used": "http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun",
+  "attempts": [
+   {
+    "url": "http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "日 Fuji TV",
+  "tvg_id": "FujiTV.jp@JOCXDTV",
+  "ok": true,
+  "used": "https://fujitv4.mov3.co/hls/fujitv.m3u8",
+  "attempts": [
+   {
+    "url": "https://fujitv4.mov3.co/hls/fujitv.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "日 GSTV",
+  "tvg_id": "GSTV.jp@SD",
+  "ok": true,
+  "used": "https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)",
+  "attempts": [
+   {
+    "url": "https://japaneast.av.mk.io/mediakindcdn-mediakind/ca01a143-f823-4432-b670-c22ff9643ce4/index.qfm/manifest(format=m3u8-cmaf)",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "日 MTV (Japan)",
+  "tvg_id": "MTV.jp@SD",
+  "ok": true,
+  "used": "http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun",
+  "attempts": [
+   {
+    "url": "http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "日 NHK General TV JOJG-DTV",
+  "tvg_id": "NHKGeneralTV.jp@JOJGDTV",
+  "ok": true,
+  "used": "https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8",
+  "attempts": [
+   {
+    "url": "https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "日 Nippon TV",
+  "tvg_id": "NipponTV.jp@JOAXDTV",
+  "ok": true,
+  "used": "https://ntv5.mov3.co/hls/ntv.m3u8",
+  "attempts": [
+   {
+    "url": "https://ntv5.mov3.co/hls/ntv.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "日 Sakuranbo TV",
+  "tvg_id": "SakuranboTV.jp@JOCYDTV",
+  "ok": true,
+  "used": "https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8",
+  "attempts": [
+   {
+    "url": "https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "日 TV Asahi",
+  "tvg_id": "TVAsahi.jp@JOEXDTV",
+  "ok": true,
+  "used": "https://tvasahi.mov3.co/hls/tvasahi.m3u8",
+  "attempts": [
+   {
+    "url": "https://tvasahi.mov3.co/hls/tvasahi.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "日 TV Tokyo",
+  "tvg_id": "TVTokyo.jp@JOTXDTV",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://tvtokyo.mov3.co/hls/tvtokyo.m3u8",
+    "status": 404,
+    "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "日 TV-U Yamagata",
+  "tvg_id": "TVUYamagata.jp@JOWIDTV",
+  "ok": true,
+  "used": "https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8",
+  "attempts": [
+   {
+    "url": "https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "日 Weathernews",
+  "tvg_id": "Weathernews.jp@SD",
+  "ok": true,
+  "used": "https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8",
+  "attempts": [
+   {
+    "url": "https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "日 YTS Yamagata TV",
+  "tvg_id": "YTSYamagataTV.jp@JOYIDTV",
+  "ok": true,
+  "used": "https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8",
+  "attempts": [
+   {
+    "url": "https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "星空卫视",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=bc420cf8383e85e2&t=646561327491237044&line=0&token=xxx",
+  "attempts": [
+   {
+    "url": "http://jy.bhzz.today:2026/YY1/WMHS.php?id=bc420cf8383e85e2&t=646561327491237044&line=0&token=xxx",
+    "status": 200,
+    "head": "直连媒体流 OK (video/mp4)",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "江苏卫视",
+  "tvg_id": "江苏卫视",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub",
+  "attempts": [
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "江西卫视",
+  "tvg_id": "江西卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=jxws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=jxws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "河北卫视",
+  "tvg_id": "河北卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=hbws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=hbws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "河南卫视",
+  "tvg_id": "河南卫视",
+  "ok": true,
+  "used": "http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=hnws",
+    "status": 0,
+    "head": "TimeoutError: The read operation timed out",
+    "ok": false
+   },
+   {
+    "url": "http://58.248.112.205:8006/GD_CUCC/G_HENAN-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHWZ%2Fm7n7CVTCrcobp4nZ6sZSM%2B19aM2hw2IMIRHBBV72&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
+    "status": 404,
+    "head": "",
+    "ok": false
+   },
+   {
+    "url": "http://jxcbn.ws-cdn.gitv.tv/hls/HENHD/index.m3u8?gMac=unknown&livodToken=c7713f989c35d7b798afec34071e72743fa784617458f4679369d1842cd422ac_1720508889_604800&fromCDN=ws",
+    "status": 403,
+    "head": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\t\t<meta ",
+    "ok": false
+   },
+   {
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   },
+   {
+    "url": "http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226320/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   },
+   {
+    "url": "http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=d17afd3bcdb456dae3735999a378e6c3&wsTime=1795140240",
+    "status": 403,
+    "head": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\t\t<meta ",
+    "ok": false
+   },
+   {
+    "url": "https://www.yangshipin.cn/tv/home?pid=600002525",
+    "status": 200,
+    "head": "正文不像流: <!DOCTYPE html><html lang=zh-CN><head><meta charset=utf-8><m",
+    "ok": false
+   },
+   {
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 BFM TV",
+  "tvg_id": "BFMTV.fr@SD",
+  "ok": true,
+  "used": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 Canal+",
+  "tvg_id": "CanalPlus.fr@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4177424223ffc540a587de",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 Disney Channel (France)",
+  "tvg_id": "DisneyChannel.fr@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 Euronews French",
+  "tvg_id": "EuronewsFrench.fr@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8",
+    "status": 403,
+    "head": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 Eurosport 1",
+  "tvg_id": "Eurosport1.fr@France",
+  "ok": true,
+  "used": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 Eurosport 2",
+  "tvg_id": "Eurosport2.fr@France",
+  "ok": true,
+  "used": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 France 2",
+  "tvg_id": "France2.fr@SD",
+  "ok": true,
+  "used": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 France 24",
+  "tvg_id": "France24.fr@French",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+    "status": 0,
+    "head": "TimeoutError: _ssl.c:993: The handshake operation timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 France 3",
+  "tvg_id": "France3.fr@National",
+  "ok": true,
+  "used": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 France 4",
+  "tvg_id": "France4.fr@SD",
+  "ok": true,
+  "used": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 France 5",
+  "tvg_id": "France5.fr@SD",
+  "ok": true,
+  "used": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 Gong",
+  "tvg_id": "Gong.fr@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8",
+    "status": 403,
+    "head": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 Mangas",
+  "tvg_id": "Mangas.fr@SD",
+  "ok": true,
+  "used": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mangas/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 Museum TV French",
+  "tvg_id": "MuseumTVFrench.fr@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01492-secomsasmediart-museumtv-eng-samsungit/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 Nickelodeon (France)",
+  "tvg_id": "Nickelodeon.fr@SD",
+  "ok": true,
+  "used": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 RMC Decouverte",
+  "tvg_id": "RMCDecouverte.fr@SD",
+  "ok": true,
+  "used": "https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8",
+  "attempts": [
+   {
+    "url": "https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 Science & Vie TV",
+  "tvg_id": "ScienceVieTV.fr@SD",
+  "ok": true,
+  "used": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 TF1",
+  "tvg_id": "TF1.fr@SD",
+  "ok": true,
+  "used": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 Trace Sport Stars",
+  "tvg_id": "TraceSportStars.fr@HD",
+  "ok": true,
+  "used": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "法 arte (France)",
+  "tvg_id": "arte.fr@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://5.180.164.197:8080/ARTEFR/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "浙江卫视",
+  "tvg_id": "浙江卫视",
+  "ok": true,
+  "used": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+  "attempts": [
+   {
+    "url": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "海南卫视",
+  "tvg_id": "海南卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=hinws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=hinws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "海峡卫视",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://10.fast.hidns.vip/163189/hxws/",
+  "attempts": [
+   {
+    "url": "https://10.fast.hidns.vip/163189/hxws/",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "深圳卫视",
+  "tvg_id": "深圳卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=szws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=szws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "湖北卫视",
+  "tvg_id": "湖北卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=hubws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=hubws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "湖南卫视",
+  "tvg_id": "湖南卫视",
+  "ok": true,
+  "used": "http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "澳 10 Bold",
+  "tvg_id": "10Bold.au@Sydney",
+  "ok": true,
+  "used": "https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8",
+  "attempts": [
+   {
+    "url": "https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "澳 9Gem",
+  "tvg_id": "9Gem.au@Sydney",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://9now-livestreams.akamaized.net/hls/live/2008311/gem-syd/master.m3u8",
+    "status": 400,
+    "head": "<HTML><HEAD>\n<TITLE>Invalid URL</TITLE>\n</HEAD><BODY>\n<H1>Invalid URL</H1>\nThe requested URL \"&#91;no&#32;URL&#93;\", is ",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "澳 9Go!",
+  "tvg_id": "9Go.au@Sydney",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://9now-livestreams.akamaized.net/hls/live/2008312/go-syd/master.m3u8",
+    "status": 400,
+    "head": "<HTML><HEAD>\n<TITLE>Invalid URL</TITLE>\n</HEAD><BODY>\n<H1>Invalid URL</H1>\nThe requested URL \"&#91;no&#32;URL&#93;\", is ",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "澳 9Life",
+  "tvg_id": "9Life.au@Sydney",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://9now-livestreams.akamaized.net/hls/live/2008313/life-syd/master.m3u8",
+    "status": 0,
+    "head": "TimeoutError: _ssl.c:993: The handshake operation timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "澳 ABC Entertains",
+  "tvg_id": "ABCEntertains.au@Sydney",
+  "ok": true,
+  "used": "https://c.mjh.nz/abc-me.m3u8",
+  "attempts": [
+   {
+    "url": "https://c.mjh.nz/abc-me.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "澳 ABC Kids",
+  "tvg_id": "ABCKids.au@Sydney",
+  "ok": true,
+  "used": "https://c.mjh.nz/abc-kids.m3u8",
+  "attempts": [
+   {
+    "url": "https://c.mjh.nz/abc-kids.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "澳 ABC News (Australia)",
+  "tvg_id": "ABCNews.au@Sydney",
+  "ok": true,
+  "used": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8",
+  "attempts": [
+   {
+    "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "澳 ABC TV",
+  "tvg_id": "ABCTV.au@NSW",
+  "ok": true,
+  "used": "https://c.mjh.nz/abc-nsw.m3u8",
+  "attempts": [
+   {
+    "url": "https://c.mjh.nz/abc-nsw.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "澳 ABC TV Plus",
+  "tvg_id": "ABCTVPlus.au@Sydney",
+  "ok": true,
+  "used": "https://c.mjh.nz/abc-tv-plus.m3u8",
+  "attempts": [
+   {
+    "url": "https://c.mjh.nz/abc-tv-plus.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "澳 Channel 9 (Australia)",
+  "tvg_id": "Channel9.au@Sydney",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/syd/ch9/hls/r1/index.m3u8",
+    "status": 200,
+    "head": "正文不像流: <!DOCTYPE html><html lang=\"en\"><head><meta charSet=\"utf-8\"/>",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "澳 Fox Sports News",
+  "tvg_id": "FoxSportsNews.au@SD",
+  "ok": true,
+  "used": "https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8",
+  "attempts": [
+   {
+    "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "澳 Nickelodeon (Australia)",
+  "tvg_id": "Nickelodeon.au@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://i.mjh.nz/.r/10shake-nsw.m3u8",
+    "status": 0,
+    "head": "ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "澳 Star Channel International",
+  "tvg_id": "StarChannelInternational.gr@HD",
+  "ok": true,
+  "used": "https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8",
+  "attempts": [
+   {
+    "url": "https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "甘肃卫视",
+  "tvg_id": "甘肃卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=gsws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=gsws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 A&E",
+  "tvg_id": "AE.us@East",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://cache0.wonvt.st/live/0c4r73315dt0we0fitn3j/master.m3u8",
+    "status": 502,
+    "head": "{\"ok\":false,\"error\":\"upstream_unavailable\",\"status\":502,\"detail\":\"<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\\\"no-js",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 ABC",
+  "tvg_id": "ABC.us@East",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8",
+    "status": 502,
+    "head": "{\"ok\":false,\"error\":\"upstream_unavailable\",\"status\":502,\"detail\":\"<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\\\"no-js",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 AMC (United States)",
+  "tvg_id": "AMC.us@EastHD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://41.205.93.154/AMC/index.m3u8",
+    "status": 404,
+    "head": "not found\n",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 Animal Planet (United States)",
+  "tvg_id": "AnimalPlanet.us@East",
+  "ok": true,
+  "used": "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8",
+  "attempts": [
+   {
+    "url": "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 Bloomberg TV",
+  "tvg_id": "BloombergTV.us@US",
+  "ok": true,
+  "used": "http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8",
+  "attempts": [
+   {
+    "url": "http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 Bravo",
+  "tvg_id": "Bravo.us@East",
+  "ok": true,
+  "used": "http://41.205.93.154/BRAVO/index.m3u8",
+  "attempts": [
+   {
+    "url": "http://41.205.93.154/BRAVO/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 CBN News",
+  "tvg_id": "CBNNews.us@SD",
+  "ok": true,
+  "used": "https://fastly.live.brightcove.com/6380396819112/us-east-1/734546207001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiczFpM3ZpLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiNzM0NTQ2MjA3MDAxIiwiZWhuIjoiZmFzdGx5LmxpdmUuYnJpZ2h0Y292ZS5jb20iLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjczNDU0NjIwNzAwMSJdLCJqdGkiOiI2MzgwMzk2ODE5MTEyIn0.GDYp4IWtzwPkupEWeeOavnioVknO-Ev3UGlHvM1rE6I/playlist-hls.m3u8",
+  "attempts": [
+   {
+    "url": "https://fastly.live.brightcove.com/6380396819112/us-east-1/734546207001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiczFpM3ZpLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiNzM0NTQ2MjA3MDAxIiwiZWhuIjoiZmFzdGx5LmxpdmUuYnJpZ2h0Y292ZS5jb20iLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjczNDU0NjIwNzAwMSJdLCJqdGkiOiI2MzgwMzk2ODE5MTEyIn0.GDYp4IWtzwPkupEWeeOavnioVknO-Ev3UGlHvM1rE6I/playlist-hls.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 CBS News 24/7",
+  "tvg_id": "CBSNews247.us@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8",
+    "status": 401,
+    "head": "分片取不到 {\"status_code\":401,\"message\":\"JWT verification fails\"}\n",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 CNN",
+  "tvg_id": "CNN.us@SD",
+  "ok": true,
+  "used": "https://tvsen6.aynaott.com/cnn/index.m3u8",
+  "attempts": [
+   {
+    "url": "https://tvsen6.aynaott.com/cnn/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 Cartoon Network (United States)",
+  "tvg_id": "CartoonNetwork.us@East",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8",
+    "status": 403,
+    "head": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"ht",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 Discovery Channel (United States)",
+  "tvg_id": "DiscoveryChannel.us@East",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://212.5.144.156:8080/discovery/index.m3u8",
+    "status": 403,
+    "head": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Streaming server</title>\n  <meta name=\"fragment\" content=\"!\" />\n  <meta name=\"vie",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 Fox Sports 1",
+  "tvg_id": "FoxSports1.us@HD",
+  "ok": true,
+  "used": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
+  "attempts": [
+   {
+    "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 Freeform",
+  "tvg_id": "Freeform.us@East",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9",
+    "status": 503,
+    "head": "playlist upstream unavailable",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 HLN",
+  "tvg_id": "HLN.us@SD",
+  "ok": true,
+  "used": "http://23.237.104.106:8080/USA_HLN/index.m3u8",
+  "attempts": [
+   {
+    "url": "http://23.237.104.106:8080/USA_HLN/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 Lifetime",
+  "tvg_id": "Lifetime.us@East",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://tvsen7.aynascope.net/lifetime/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 NBA TV",
+  "tvg_id": "NBATV.us@SD",
+  "ok": true,
+  "used": "http://23.237.104.106:8080/USA_NBA/index.m3u8",
+  "attempts": [
+   {
+    "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 NBC",
+  "tvg_id": "NBC.us@East",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://stream.cammonitorplus.net/1785/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 NBC News NOW",
+  "tvg_id": "NBCNewsNOW.us@SD",
+  "ok": true,
+  "used": "https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001",
+  "attempts": [
+   {
+    "url": "https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 NFL Network",
+  "tvg_id": "NFLNetwork.us@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://tvsen6.aynaott.com/nfl/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: _ssl.c:993: The handshake operation timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 NHL Network",
+  "tvg_id": "NHLNetwork.us@SD",
+  "ok": true,
+  "used": "https://nhl-firetv.amagi.tv/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://nhl-firetv.amagi.tv/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 Newsmax 2",
+  "tvg_id": "Newsmax2.us@SD",
+  "ok": true,
+  "used": "https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 Nickelodeon (United States)",
+  "tvg_id": "Nickelodeon.us@East",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://cache0.wonvt.st/live/1ewxgzu023dos60vlh62k/master.m3u8",
+    "status": 502,
+    "head": "{\"ok\":false,\"error\":\"upstream_unavailable\",\"status\":502,\"detail\":\"<!DOCTYPE html>\\n<!--[if lt IE 7]> <html class=\\\"no-js",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 PBS",
+  "tvg_id": "PBS.us@East",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://pbs.lls.cdn.pbs.org/est/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 RFD-TV",
+  "tvg_id": "RFDTV.us@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://rfdtv-jw.cdn.vustreams.com/live/7cba1a3b-318a-4097-8492-374478370b91/live.isml/7cba1a3b-318a-4097-8492-374478370b91.m3u8",
+    "status": 503,
+    "head": "",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 SYFY",
+  "tvg_id": "SYFY.us@East",
+  "ok": true,
+  "used": "http://23.237.104.106:8080/USA_SYFY/index.m3u8",
+  "attempts": [
+   {
+    "url": "http://23.237.104.106:8080/USA_SYFY/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 The Weather Channel",
+  "tvg_id": "TheWeatherChannel.us@SD",
+  "ok": true,
+  "used": "https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8",
+  "attempts": [
+   {
+    "url": "https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "美 USA Network",
+  "tvg_id": "USANetwork.us@East",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://200.32.231.178/USA_NETWORK/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 5USA",
+  "tvg_id": "5USA.uk@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://lb.iptvnetwork.net/ls28/10115/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 BBC Four",
+  "tvg_id": "BBCFour.uk@UK",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd",
+    "status": 404,
+    "head": "<!DOCTYPE html>\n<html lang=\"en-us\"\n    prefix=\"content: http://purl.org/rss/1.0/modules/content/ dc: http://purl.org/dc/",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 BBC One",
+  "tvg_id": "BBCOne.uk@London",
+  "ok": true,
+  "used": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 BBC Parliament",
+  "tvg_id": "BBCParliament.uk@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_parliament/iptv_hd_abr_v1.mpd",
+    "status": 403,
+    "head": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"ht",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 BBC Scotland",
+  "tvg_id": "BBCScotland.uk@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/iptv_hd_abr_v1.mpd",
+    "status": 403,
+    "head": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"ht",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 BBC Three",
+  "tvg_id": "BBCThree.uk@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/iptv_hd_abr_v1.mpd",
+    "status": 403,
+    "head": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"ht",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 BBC UHD 4",
+  "tvg_id": "BBCUHD4.uk@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://45.14.84.37/bbc4/index.m3u8",
+    "status": 0,
+    "head": "TimeoutError: timed out",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 CBBC",
+  "tvg_id": "CBBC.uk@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/iptv_hd_abr_v1.mpd",
+    "status": 403,
+    "head": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"ht",
+    "ok": false
+   },
+   {
+    "url": "https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd",
+    "status": 404,
+    "head": "<!DOCTYPE html>\n<html lang=\"en-us\"\n    prefix=\"content: http://purl.org/rss/1.0/modules/content/ dc: http://purl.org/dc/",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 Channel 4 (United Kingdom)",
+  "tvg_id": "Channel4.uk@UK",
+  "ok": true,
+  "used": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 Channel 5 (United Kingdom)",
+  "tvg_id": "Channel5.uk@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://lb.iptvnetwork.net/ls28/10105/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 Discovery Channel (United Kingdom)",
+  "tvg_id": "DiscoveryChannel.uk@UK",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://37.49.224.5/stream/11/index.m3u8",
+    "status": 404,
+    "head": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</c",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 E4",
+  "tvg_id": "E4.uk@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://lb.iptvnetwork.net/ls28/10113/playlist.m3u8",
+    "status": 0,
+    "head": "gaierror: [Errno 11001] getaddrinfo failed",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 Eurosport 1 UK",
+  "tvg_id": "Eurosport1.fr@UK",
+  "ok": true,
+  "used": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 Eurosport 2 UK",
+  "tvg_id": "Eurosport2.fr@UK",
+  "ok": true,
+  "used": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 More4",
+  "tvg_id": "More4.uk@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://82.47.42.44/stream/402/index.m3u8",
+    "status": 0,
+    "head": "ConnectionRefusedError: [WinError 10061] 由于目标计算机积极拒绝，无法连接。",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 NOW Rock",
+  "tvg_id": "NOWRock.uk@SD",
+  "ok": true,
+  "used": "https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 Pop",
+  "tvg_id": "Pop.uk@SD",
+  "ok": true,
+  "used": "https://amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-popkids-lggb/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "https://amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-popkids-lggb/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 Quest",
+  "tvg_id": "Quest.uk@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://82.47.42.44/stream/385/index.m3u8",
+    "status": 0,
+    "head": "ConnectionRefusedError: [WinError 10061] 由于目标计算机积极拒绝，无法连接。",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 Sky Sports F1",
+  "tvg_id": "SkySportsF1.uk@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8",
+    "status": 404,
+    "head": "Invalid stream ID or file.",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 Sky Sports News",
+  "tvg_id": "SkySportsNews.uk@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8",
+    "status": 404,
+    "head": "Invalid stream ID or file.",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 TJC",
+  "tvg_id": "TJC.uk@SD",
+  "ok": true,
+  "used": "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8",
+  "attempts": [
+   {
+    "url": "https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "国际频道",
+  "name": "英 Tiny Pop",
+  "tvg_id": "TinyPop.uk@SD",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8",
+    "status": 403,
+    "head": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "西藏卫视",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=xzws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=xzws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "贵州卫视",
+  "tvg_id": "贵州卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=gzws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=gzws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "咪咕体育",
+  "name": "辽宁体育",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://120.76.248.139/live/bfgd/4200000611.m3u8",
+  "attempts": [
+   {
+    "url": "http://120.76.248.139/live/bfgd/4200000611.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "辽宁卫视",
+  "tvg_id": "辽宁卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=lnws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=lnws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "重庆卫视",
+  "tvg_id": "重庆卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=cqws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=cqws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "陕西卫视",
+  "tvg_id": "陕西卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=sxws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=sxws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "青海卫视",
+  "tvg_id": "青海卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=qhws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=qhws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "香港卫视",
+  "tvg_id": "",
+  "ok": true,
+  "used": "https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8",
+  "attempts": [
+   {
+    "url": "https://piccpndali.v.myalicdn.com/audio/xianggangweishi_2.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "中国新闻",
+  "name": "黑龙江卫视",
+  "tvg_id": "黑龙江卫视",
+  "ok": true,
+  "used": "https://iptv.catvod.com/catvod.php?id=hljws",
+  "attempts": [
+   {
+    "url": "https://iptv.catvod.com/catvod.php?id=hljws",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "마포FM",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://115.85.182.39/mapofm?type=.mp3",
+  "attempts": [
+   {
+    "url": "http://115.85.182.39/mapofm?type=.mp3",
+    "status": 200,
+    "head": "直连媒体流 OK (audio/mpeg)",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "명품",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://jun28w.saycast.com/",
+    "status": 200,
+    "head": "正文不像流: <!doctype html>\n<html lang=\"ko\" data-n-head=\"%7B%22lang%22:%",
+    "ok": false
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "안동MBC AM",
+  "tvg_id": "",
+  "ok": true,
+  "used": "http://andong.webcasting.co.kr:1935/live/amlive/playlist.m3u8",
+  "attempts": [
+   {
+    "url": "http://andong.webcasting.co.kr:1935/live/amlive/playlist.m3u8",
+    "status": 200,
+    "head": "HLS + 分片 OK",
+    "ok": true
+   }
+  ]
+ },
+ {
+  "group": "韩国电台",
+  "name": "황금",
+  "tvg_id": "",
+  "ok": false,
+  "used": "",
+  "attempts": [
+   {
+    "url": "http://xmfhxm.saycast.com/",
+    "status": 200,
+    "head": "正文不像流: <!doctype html>\n<html lang=\"ko\" data-n-head=\"%7B%22lang%22:%",
+    "ok": false
+   }
+  ]
+ }
+]
