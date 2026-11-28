@@ -103,7 +103,7 @@ def main():
     old_map = {n: r for _, n, r, _ in old}
     new_map = {n: r for _, n, r, _ in new}
 
-    print("%-26s %-42s %s" % ("频道", "旧版解析器拿到的 referer", "修好后拿到的 referer"))
+    print("%-26s %-42s %s" % ("频道", "旧版解析逻辑拿到的 referer", "当前解析逻辑拿到的 referer"))
     print("-" * 110)
     diff = 0
     for _, name, ref, _ in new:
@@ -111,8 +111,11 @@ def main():
         if o != ref:
             diff += 1
             print("%-26s %-42s %s" % (name[:25], o or "(无)", ref or "(无)"))
-    print("\n两种解析结果不一致的频道：%d 个" % diff)
-    if diff == 0:
+    print("\n两种解析逻辑结果不一致的频道：%d 个" % diff)
+    if diff:
+        print("  → 也就是说：如果 App 还用旧的那套粘性解析，这 %d 个频道拿到的 Referer 都会是错的。" % diff)
+        print("  → 当前列表 + 修正后的解析器，每个频道拿到的都是**自己的** referer（没有就是没有）。")
+    else:
         print("✔ 当前列表里没有 Referer 归属歧义")
     return 0
 
