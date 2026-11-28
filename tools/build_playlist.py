@@ -37,6 +37,7 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -269,6 +270,26 @@ def is_migu_own_content(url):
     return bool(re.search(r"Contentid=3\d+", url)) and "channel-id=FifastbLive" in url
 
 
+def encode_url(url):
+    """把 URL 里的非 ASCII 字符（中文台名等）做百分号编码。
+
+    上游有形如
+        http://host:99/live/辽宁体育/index.m3u8
+    的地址。非 ASCII 的 URL 在 Python 的 urllib、Android 的 OkHttp/Media3 里
+    表现各不相同（实测 Python 直接报 UnicodeEncodeError），
+    统一编码成 %XX 之后两边行为一致。
+    只编 path，query 保持原样（避免改坏签名参数）。
+    """
+    if not any(ord(c) > 127 for c in url):
+        return url
+    if "://" not in url:
+        return url
+    head, sep, rest = url.partition("://")
+    path, qsep, query = rest.partition("?")
+    path = urllib.parse.quote(path, safe="/:@!$&'()*+,;=-._~%")
+    return head + sep + path + qsep + query
+
+
 # ── 韩国电视台白名单（全国性频道，去掉地区台与重复台）───────────────
 KR_TV_KEEP = {
     "KBS1", "KBS 1 UHD", "KBS2", "KBS News D", "KBS LiveCam DokDo",
@@ -414,6 +435,16 @@ def parse_m3u(text):
     return out
 
 
+def usable_urls(urls):
+    """只保留 App 真能播的协议。
+
+    - `mitv://` 是咪咕 App 私有的取流协议，Media3 / OkHttp 都不认，
+      留在列表里只是让「换源」多试一次然后失败。
+    - `rtsp://` / `rtmp://` 同理（App 只做 HTTP(S) + HLS）。
+    """
+    return [u for u in urls if u.lower().startswith(("http://", "https://"))]
+
+
 def merge_mirrors(entries, cap=MAX_MIRRORS):
     """同名频道合并成一条，多路地址按出现顺序排列。"""
     order, buckets = [], {}
@@ -424,14 +455,15 @@ def merge_mirrors(entries, cap=MAX_MIRRORS):
                             "urls": [], "referer": e.get("referer")}
             order.append(key)
         b = buckets[key]
-        for u in e["urls"]:
+        for u in usable_urls(e["urls"]):
             if u not in b["urls"]:
                 b["urls"].append(u)
     out = []
     for k in order:
         b = buckets[k]
         b["urls"] = b["urls"][:cap]
-        out.append(b)
+        if b["urls"]:
+            out.append(b)
     return out
 
 
@@ -452,7 +484,7 @@ def apply_kr_patch(channels):
         live = index.get(norm_name(ch["name"]))
         if not live:
             continue
-        merged = list(live)
+        merged = usable_urls(list(live))
         for u in ch["urls"]:
             if u not in merged:
                 merged.append(u)
@@ -657,6 +689,9 @@ def dump(groups, out_path):
             continue
         lines.append("#EXTGRP:%s" % gname)
         for ch in channels:
+            urls = usable_urls(ch["urls"])
+            if not urls:
+                continue          # 只剩 App 播不了的协议 → 整个台不要
             attrs = []
             if ch["attrs"].get("tvg-id"):
                 attrs.append('tvg-id="%s"' % ch["attrs"]["tvg-id"])
@@ -664,11 +699,14 @@ def dump(groups, out_path):
                 attrs.append('tvg-logo="%s"' % ch["attrs"]["tvg-logo"])
             attrs.append('group-title="%s"' % gname)
             lines.append("#EXTINF:-1 %s,%s" % (" ".join(attrs), ch["name"]))
-            for u in ch["urls"]:
-                lines.append(u)
+            # #EXTVLCOPT 必须写在 URL **前面**（M3U 标准顺序）：
+            # 它描述的是紧随其后的那几条 URL。写到 URL 后面的话，
+            # 解析器读到的 referer 会整体错位一个频道。
             if ch.get("referer"):
                 lines.append("#EXTVLCOPT:http-referrer=%s" % ch["referer"])
-        total += len(channels)
+            for u in urls:
+                lines.append(encode_url(u))
+            total += 1
         lines.append("")
     os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
     with io.open(out_path, "w", encoding="utf-8", newline="\n") as f:
