@@ -31,7 +31,6 @@ class PlayerActivity : AppCompatActivity() {
     private var index = 0
     private var referer: String? = null
     private var channelName = ""
-    private var channelGroup = ""
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -40,15 +39,12 @@ class PlayerActivity : AppCompatActivity() {
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
 
         channelName = intent.getStringExtra(EXTRA_NAME).orEmpty()
-        channelGroup = intent.getStringExtra(EXTRA_GROUP).orEmpty()
         referer = intent.getStringExtra(EXTRA_REFERER)
         @Suppress("UNCHECKED_CAST")
         val list = intent.getStringArrayListExtra(EXTRA_URLS) ?: arrayListOf<String>()
         urls = list
 
-        binding.tvTitle.text = channelName
-        binding.tvSubtitle.text = channelGroup
-
+        // v1.1：左上角的台名/分组文字已移除，画面不再被文字压住
         player = ExoPlayer.Builder(this).build().also { binding.playerView.player = it }
         player?.addListener(errorListener)
 
@@ -71,7 +67,7 @@ class PlayerActivity : AppCompatActivity() {
                 index++
                 playCurrent()
             } else {
-                showError("所有源都打不开（${error.errorCodeName}）")
+                showError("$channelName · 所有源都打不开（${error.errorCodeName}）")
             }
         }
     }
@@ -84,7 +80,6 @@ class PlayerActivity : AppCompatActivity() {
         }
         binding.tvError.visibility = View.GONE
         binding.actionBar.visibility = View.GONE
-        binding.tvSubtitle.text = "$channelGroup · 源 ${index + 1}/${urls.size}"
 
         lifecycleScope.launch {
             val url = withContext(Dispatchers.IO) { resolvePls(raw) }
@@ -149,14 +144,12 @@ class PlayerActivity : AppCompatActivity() {
 
     companion object {
         private const val EXTRA_NAME = "name"
-        private const val EXTRA_GROUP = "group"
         private const val EXTRA_URLS = "urls"
         private const val EXTRA_REFERER = "referer"
 
         fun start(context: Context, channel: Channel) {
             val intent = Intent(context, PlayerActivity::class.java).apply {
                 putExtra(EXTRA_NAME, channel.name)
-                putExtra(EXTRA_GROUP, channel.group)
                 putExtra(EXTRA_URLS, ArrayList(channel.urls))
                 putExtra(EXTRA_REFERER, channel.referer)
             }
