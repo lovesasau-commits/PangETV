@@ -1,4 +1,4 @@
-﻿分组,频道,tvg-id,是否可用,命中地址,尝试数,状态码,响应摘要
+·分组,频道,tvg-id,是否可用,命中地址,尝试数,状态码,响应摘要
 常用,CCTV-1 综合,CCTV1,否,,8,404,
 常用,CCTV-1 综合,CCTV1,否,,8,403,"<!DOCTYPE html> <html> 	<head> 		<meta charset=""utf-8""> 		<meta http-equiv=""X-UA-Compatible"" content=""IE=edge""> 		<meta "
 常用,CCTV-1 综合,CCTV1,否,,8,0,TimeoutError: timed out
@@ -83,7 +83,7 @@
 常用,咪咕 五星体育,,是,http://38.75.136.137:98/gslb/dsdqpub/wxtyhd.m3u8?auth=testpub,2,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-TARGETDURATION:16 #EXT-X-MEDIA-SEQUENCE:14912 #EXTINF:7.480000, mkt/segment_14912.ts #EX"
 常用,咪咕 劲爆体育,,是,http://183.237.95.108:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=0&authid=0,1,200,"#EXTM3U ##EXT-X-VERSION:3 #EXT-X-ALLOW-CACHE:YES #EXT-X-TARGETDURATION:6 #EXT-X-MEDIA-SEQUENCE:11477833 #EXTINF:5, no de"
 常用,咪咕 魅力足球,,否,,2,0,UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-13: ordinal not in range(128)
-常用,咪咕 魅力足球,,是,http://1.192.243.163:8188/rtp/239.16.20.113:11130,2,200,"G�䱯��$� ��/#����ƭ��1]��UǨ8��?�o� �Sp�%-����Φ�a�]�r��A1m��� @��^�*OGgD�0`	.`|�� �)�,	-Wo����|ZU�\Ik�5��"
+常用,咪咕 魅力足球,,是,http://1.192.243.163:8188/rtp/239.16.20.113:11130,2,200,"G···�䱯��$� ��/#����ƭ��1]·��UǨ8��?·�o� ··�Sp�%-����Φ�·a�]�r·��A1m��·�·@��^·�*OG·gD�0·`	.`|��·�·)�,	-Wo��··��|ZU�\Ik�··5��"
 常用,咪咕 全民热练,,是,http://gslbserv.itv.cmvideo.cn/3000000020000031315/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000031315&livemode=1&stbId=YanG-1989,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-TARGETDURATION:10 #EXT-X-MEDIA-SEQUENCE:179565303 #EXTINF:10, 3000000020000031315_150000"
 常用,咪咕 睛彩竞技,睛彩竞技,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=YanG-1989,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-TARGETDURATION:10 #EXT-X-MEDIA-SEQUENCE:179567401 #EXTINF:10, 3000000020000011528_150000"
 常用,咪咕 睛彩篮球,睛彩篮球,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-TARGETDURATION:10 #EXT-X-MEDIA-SEQUENCE:179567402 #EXTINF:10, 3000000020000011529_150000"
@@ -91,8 +91,7 @@
 常用,咪咕 游戏风云,,否,,5,0,UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-13: ordinal not in range(128)
 常用,咪咕 游戏风云,,否,,5,200,sign error
 常用,咪咕 游戏风云,,否,,5,403,"{""code"":""40310014"",""msg"":""invalid Referer header""}"
-常用,咪咕 游戏风云,,是,http://1.192.243.163:8188/rtp/239.16.20.112:11120,5,200,"Gۭ����z��Yr1�' Ƙ�e�e~�
-���s}�^���4�����QO�""��yb�7�]����� Gk��B�sH5U�cp}�ɿֿfq�,s ��.��Nǀ�/��/h���L��QI��"
+常用,咪咕 游戏风云,,是,http://1.192.243.163:8188/rtp/239.16.20.112:11120,5,200,"G···ۭ·����z�·�·Yr1�'·Ƙ�e�e~��·��s}·�^·���4�����·QO·�""��yb�·7�]�·����·Gk��B�sH5U·�cp}�ɿֿfq�,s ·��.��Nǀ�/��/·h���·L��QI��"
 常用,CCTV-5 体育,CCTV5,否,,9,404,
 常用,CCTV-5 体育,CCTV5,否,,9,403,"<!DOCTYPE html> <html> 	<head> 		<meta charset=""utf-8""> 		<meta http-equiv=""X-UA-Compatible"" content=""IE=edge""> 		<meta "
 常用,CCTV-5 体育,CCTV5,否,,9,0,TimeoutError: timed out
@@ -136,7 +135,7 @@
 常用,TBN 울산교통방송,,是,http://radio2.tbn.or.kr:1935/ulsan/myStream/playlist.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-STREAM-INF:BANDWIDTH=98534,CODECS=""mp4a.40.2"" chunklist_w915951537.m3u8 "
 常用,MBC충북 FM4U,,是,http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-ALLOW-CACHE:NO #EXT-X-TARGETDURATION:11 #EXT-X-MEDIA-SEQUENCE:904572 #EXTINF:9.984, medi"
 常用,MBC충북 표준FM,,是,http://211.33.246.4:32954/radio_stfm/myStream.sdp/chunklist_w392819215.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-ALLOW-CACHE:NO #EXT-X-TARGETDURATION:11 #EXT-X-MEDIA-SEQUENCE:271685 #EXTINF:9.985, medi"
-常用,마포FM,,是,http://115.85.182.39/mapofm?type=.mp3,1,200,"��p�����/I�;C	�e�8�_@�� ����!]^Bt�0D`L*nQ���լ(3�K��2-gR�Ux�ʩN`8Lq�I,*�ƮP� $z�Pw!uq fQ.� ��r�w�g*]D�@��w"
+常用,마포FM,,是,http://115.85.182.39/mapofm?type=.mp3,1,200,"��p·����·�·/I�;C	�e�8·�_@·��·��·�·�!]^Bt�·0D`L*nQ���լ(3�K��··2-g·R�Ux�·ʩN`8Lq�I,*�ƮP�··$z�Pw!uq fQ.·�· ��r�w�·g*]D�@��w·"
 常用,안동MBC AM,,是,http://andong.webcasting.co.kr:1935/live/amlive/playlist.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=36633,CODECS=""mp4a.40.2"" chunklist_w1509377423.m3u8 "
 常用,befm,,是,http://befm905.live.smilecdn.com:1935/befm905_live/live/playlist.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-STREAM-INF:BANDWIDTH=189331,CODECS=""avc1.640015,mp4a.40.2"",RESOLUTION=424x240 chunklist_"
 常用,CBS Music FM,,否,,1,0,ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
@@ -162,20 +161,14 @@
 咪咕体育,广东体育,,是,http://r.jdshipin.com/LiYdg,2,200,#EXTM3U #EXT-X-VERSION:3 #EXT-X-TARGETDURATION:7 #EXT-X-MEDIA-SEQUENCE:73109105 #EXT-X-DISCONTINUITY #EXT-X-PROGRAM-DATE
 咪咕体育,咪咕 足球频道,,是,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8,1,200,"#EXTM3U #EXT-X-STREAM-INF:BANDWIDTH=4000000,RESOLUTION=1920x1080 http://files4.ott.pm/media/video/nosignal_h264/playlist"
 咪咕体育,辽宁体育,,否,,2,0,TimeoutError: timed out
-咪咕体育,辽宁体育,,是,http://120.76.248.139/live/bfgd/4200000611.m3u8,2,200,"#EXTM3U
- #EXT-X-VERSION:3
- #EXT-X-TARGETDURATION:6
- #EXT-X-MEDIA-SEQUENCE:3381172
- #EXTINF:5.000000,
- http://httplive.sl"
+咪咕体育,辽宁体育,,是,http://120.76.248.139/live/bfgd/4200000611.m3u8,2,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-TARGETDURATION:6 #EXT-X-MEDIA-SEQUENCE:3381172 #EXTINF:5.000000, http://httplive.sl"
 咪咕体育,咪咕 魅力足球,,否,,2,0,UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-13: ordinal not in range(128)
-咪咕体育,咪咕 魅力足球,,是,http://1.192.243.163:8188/rtp/239.16.20.113:11130,2,200,"G��
-�c�_b�#�4�m&�����A�<̯���`����Wل����YA?��w�]�bj�.w`���^��C�ҎBD����o`��ێ�ih���{���Y�8Sq�i^���>� O�+UT|�"
+咪咕体育,咪咕 魅力足球,,是,http://1.192.243.163:8188/rtp/239.16.20.113:11130,2,200,"G···��·�c�_b·�#�4�m&·��·���A�<̯���`����Wل����YA?��w�]�bj�.w`���^��C�ҎBD�·���o`��ێ�·ih·���{��·�Y�8Sq�·i^�·��>� O�+·UT|�·"
 咪咕体育,咪咕 游戏风云,,否,,5,200,sign error
 咪咕体育,咪咕 游戏风云,,否,,5,0,UnicodeEncodeError: 'ascii' codec can't encode characters in position 10-13: ordinal not in range(128)
 咪咕体育,咪咕 游戏风云,,否,,5,200,sign error
 咪咕体育,咪咕 游戏风云,,否,,5,403,"{""code"":""40310014"",""msg"":""invalid Referer header""}"
-咪咕体育,咪咕 游戏风云,,是,http://1.192.243.163:8188/rtp/239.16.20.112:11120,5,200,G����R��s��A`8A�Է���P T�ů�j/�$�{�ta		��y��2�)%�|\�]�Trm�X�e��?n� 3 �v����R��h~C��������\g�J_n��V�X����
+咪咕体育,咪咕 游戏风云,,是,http://1.192.243.163:8188/rtp/239.16.20.112:11120,5,200,G···����R��s��A`·8A�Է�·��P T�ů·�j/�···$�·{�ta		��y��2�)%�|\�·]�Trm�·X�e�·�?n�·3··�v·����R�·�h~C��·������\g�·J_n��V�X����
 赛事,咪咕赛事台 01（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000005308&livemode=1&stbId=YanG-1989,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-TARGETDURATION:6 #EXT-X-MEDIA-SEQUENCE:188080008 #EXTINF:6, 3000000001000005308_1500000_"
 赛事,咪咕赛事台 02（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000005969&livemode=1&stbId=YanG-1989,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-TARGETDURATION:6 #EXT-X-MEDIA-SEQUENCE:188078988 #EXTINF:6, 3000000001000005969_1500000_"
 赛事,咪咕赛事台 03（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000007218&livemode=1&stbId=YanG-1989,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-TARGETDURATION:6 #EXT-X-MEDIA-SEQUENCE:188081265 #EXTINF:6, 3000000001000007218_1500000_"
@@ -327,7 +320,7 @@
 中国新闻,CCTV-17 农业农村,CCTV17,否,,5,0,TimeoutError: timed out
 中国新闻,CCTV-17 农业农村,CCTV17,否,,5,200,sign error
 中国新闻,CCTV-17 农业农村,CCTV17,否,,5,200,sign error
-中国新闻,CCTV-17 农业农村,CCTV17,是,https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk,5,200,   ftypqt      qt     wide p9emdat! @h! @h! @h! @h! @h! @h! @h! @h! @h! @h! @h! @h! @h! @h
+中国新闻,CCTV-17 农业农村,CCTV17,是,https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk,5,200,····ftypqt  ····qt  ····wide·p9emdat!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·
 中国新闻,北京卫视,北京卫视,否,,6,404,
 中国新闻,北京卫视,北京卫视,否,,6,403,"<!DOCTYPE html> <html> 	<head> 		<meta charset=""utf-8""> 		<meta http-equiv=""X-UA-Compatible"" content=""IE=edge""> 		<meta "
 中国新闻,北京卫视,北京卫视,否,,6,0,TimeoutError: timed out
@@ -487,7 +480,7 @@
 中国新闻,宁夏卫视,,否,,4,403,"<!DOCTYPE html><html lang=""en""><head><meta charset=""UTF-8"" /><meta name=""viewport"" content=""width=device-width, initial-"
 中国新闻,宁夏卫视,,否,,4,0,TimeoutError: timed out
 中国新闻,宁夏卫视,,否,,4,0,TimeoutError: timed out
-中国新闻,宁夏卫视,,是,https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk,4,200,   ftypqt      qt     wide p9emdat! @h! @h! @h! @h! @h! @h! @h! @h! @h! @h! @h! @h! @h! @h
+中国新闻,宁夏卫视,,是,https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk,4,200,····ftypqt  ····qt  ····wide·p9emdat!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·!··@h·
 中国新闻,新疆卫视,,否,,4,403,"<!DOCTYPE html> <html> 	<head> 		<meta charset=""utf-8""> 		<meta http-equiv=""X-UA-Compatible"" content=""IE=edge""> 		<meta "
 中国新闻,新疆卫视,,否,,4,0,TimeoutError: timed out
 中国新闻,新疆卫视,,否,,4,0,TimeoutError: timed out
@@ -499,14 +492,10 @@
 中国新闻,CETV-1,,否,,2,0,TimeoutError: timed out
 中国新闻,CETV-1,,是,http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub,2,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-TARGETDURATION:17 #EXT-X-MEDIA-SEQUENCE:14924 #EXTINF:8.333333, yss/segment_14924.ts #EX"
 中国新闻,CETV-2,,否,,2,0,TimeoutError: timed out
-中国新闻,CETV-2,,是,http://175.24.134.198:1234/923287211,2,200,"#EXTM3U
- #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=2084544
- 01.m3u8?msisdn=6d48b66a5b4d4a116068258cf9eb8154&mdspid=&spid="
+中国新闻,CETV-2,,是,http://175.24.134.198:1234/923287211,2,200,"#EXTM3U #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=2084544 01.m3u8?msisdn=6d48b66a5b4d4a116068258cf9eb8154&mdspid=&spid="
 中国新闻,CETV-3,,是,http://192.151.150.154/live/cetv3.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-TARGETDURATION:10 #EXT-X-MEDIA-SEQUENCE:2857 #EXTINF:10.000000, cetv3/segment_2857.ts #E"
 中国新闻,CETV-4,,否,,2,0,TimeoutError: timed out
-中国新闻,CETV-4,,是,http://175.24.134.198:1234/923287339,2,200,"#EXTM3U
- #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=2084544
- 01.m3u8?msisdn=6d48b66a5b4d4a116068258cf9eb8154&mdspid=&spid="
+中国新闻,CETV-4,,是,http://175.24.134.198:1234/923287339,2,200,"#EXTM3U #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=2084544 01.m3u8?msisdn=6d48b66a5b4d4a116068258cf9eb8154&mdspid=&spid="
 中国新闻,南方卫视,,是,http://120.198.95.220:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1,1,200,#EXTM3U ##EXT-X-VERSION:3 #EXT-X-ALLOW-CACHE:YES #EXT-X-TARGETDURATION:6 #EXT-X-MEDIA-SEQUENCE:2098983 #EXT-X-PROGRAM-DA
 中国新闻,厦门卫视,,否,,2,0,TimeoutError: timed out
 中国新闻,厦门卫视,,是,https://iptv.catvod.com/catvod.php?id=xmws,2,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-TARGETDURATION:8 #EXT-X-MEDIA-SEQUENCE:0 #EXTINF:8.333333, segment_000.ts #EXTINF:8.3333"
@@ -528,21 +517,13 @@
 中国新闻,农林卫视,,是,http://sagrad.org:8181/3m1080p/snnl.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-TARGETDURATION:12 #EXT-X-MEDIA-SEQUENCE:6053 #EXTINF:12.000000, snnl/segment_6053.ts #EX"
 中国新闻,海峡卫视,,否,,2,0,TimeoutError: timed out
 中国新闻,海峡卫视,,是,https://10.fast.hidns.vip/163189/hxws/,2,200,#EXTM3U #EXT-X-VERSION:7 #EXT-X-STREAM-INF:BANDWIDTH=1000000 /163189/hxws/video/index.php 
-中国新闻,星空卫视,,是,https://cdn.iptv8k.top/dl/jrys.php?id=21&time=20240926215313&ip=111.229.253.40,1,200,"<!DOCTYPE html>
- <html lang=""x-default"">
- <head>
-     <meta charset=""UTF-8"">
-     <meta name=""viewport"" content=""width=d"
+中国新闻,星空卫视,,是,https://cdn.iptv8k.top/dl/jrys.php?id=21&time=20240926215313&ip=111.229.253.40,1,200,"<!DOCTYPE html> <html lang=""x-default""> <head>     <meta charset=""UTF-8"">     <meta name=""viewport"" content=""width=d"
 韩国新闻,Arirang TV,ArirangTV.kr,是,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-STREAM-INF:BANDWIDTH=656000,RESOLUTION=640x360 chunklist_b656000_sleng.m3u8 #EXT-X-STREA"
 韩国新闻,Arirang TV UN,ArirangUN.kr,是,https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-STREAM-INF:BANDWIDTH=656000,RESOLUTION=640x360 chunklist_b656000_sleng.m3u8 #EXT-X-STREA"
 韩国新闻,BBS Buddhist Broadcasting,BBSTV.kr,是,http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-STREAM-INF:BANDWIDTH=2230133,CODECS=""avc1.77.41,mp4a.40.2"",RESOLUTION=1920x1080 chunklis"
 韩国新闻,BTN TV,BTNTV.kr,是,https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-STREAM-INF:BANDWIDTH=2450122,CODECS=""avc1.42001e,mp4a.40.2"",RESOLUTION=1920x1080 chunkli"
 韩国新闻,CGNTV,,是,http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-STREAM-INF:BANDWIDTH=1462272,CODECS=""avc1.640020,mp4a.40.2"" chunklist.m3u8 "
-韩国新闻,Channel A,ChannelA.kr,否,,1,403,"<html>
- <head><title>403 Forbidden</title></head>
- <body>
- <center><h1>403 Forbidden</h1></center>
- <hr><center>KTCDN3.0"
+韩国新闻,Channel A,ChannelA.kr,否,,1,403,"<html> <head><title>403 Forbidden</title></head> <body> <center><h1>403 Forbidden</h1></center> <hr><center>KTCDN3.0"
 韩国新闻,CJ OnStyle,CJOnStyle.kr,是,https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-STREAM-INF:BANDWIDTH=2273654,CODECS=""avc1.64001f,mp4a.40.2"",RESOLUTION=960x540 chunklist"
 韩国新闻,CJ OnStyle Plus,CJOnStylePlus.kr,是,https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-STREAM-INF:BANDWIDTH=1449534,CODECS=""avc1.64001e,mp4a.40.2"",RESOLUTION=720x400 chunklist"
 韩国新闻,CTS기독교TV,CTSTV.kr,否,,1,0,gaierror: [Errno 11001] getaddrinfo failed
@@ -620,9 +601,8 @@
 韩国新闻,Korea Work TV,,否,,1,0,gaierror: [Errno 11001] getaddrinfo failed
 韩国电台,Arirang FM,,是,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-STREAM-INF:BANDWIDTH=656000,RESOLUTION=640x360 chunklist_b656000_sleng.m3u8 #EXT-X-STREA"
 韩国电台,befm,,是,http://befm905.live.smilecdn.com:1935/befm905_live/live/playlist.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-STREAM-INF:BANDWIDTH=189872,CODECS=""avc1.640015,mp4a.40.2"",RESOLUTION=424x240 chunklist_"
-韩国电台,Big B Radio - Kpop,,是,https://antares.dribbcast.com/proxy/kpop?mp=/s,1,200,"��\�.��!N0w���-;;r��}k�����*) �P G��ٖ�|\����C6�""#w�EuO�.���� ɗF ��	�f,�P���Ak��'zP�o}� Fdg�:ۏ�#��4^��"
-韩国电台,BOX : K-POP 케이팝,,是,https://play.streamafrica.net/kpopradio,1,200,"���D� %+_Գl6�����h��R
-aa�$o�X1,5�"")@q؀9���""<ڱ�Q�cn�؋WC��ז	�c���hQ""(��s+	��C�i��:>�T!IY��@T��+���zHJn�N�Ak�c�8���j�"
+韩国电台,Big B Radio - Kpop,,是,https://antares.dribbcast.com/proxy/kpop?mp=/s,1,200,"��\�.��!·N0w·���-·;;·r��}k���·��*)·�P·G��ٖ�|··\��·��C6�""#w�E·uO�.���� ɗF· ·��·	�f,·�P��·�Ak��'zP�o··}� Fdg�:ۏ�·#·��·4^��"
+韩国电台,BOX : K-POP 케이팝,,是,https://play.streamafrica.net/kpopradio,1,200,"���D�·%+_Գl6�����h��Raa�$o�X1,5�"")@q··9���""·<ڱ�Q�cn�؋WC��ז	�c���hQ""(��s+	��·C�i��:>·�T!IY��@T��+���zHJn�N�Ak�c·�8���j�·"
 韩国电台,CBS 표쥰 FM 98.1MHz,,否,,1,0,gaierror: [Errno 11001] getaddrinfo failed
 韩国电台,cbs music,,否,,1,0,gaierror: [Errno 11001] getaddrinfo failed
 韩国电台,CBS Music FM,,否,,1,0,ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
@@ -632,7 +612,7 @@ aa�$o�X1,5�"")@q؀9���""<ڱ�Q�cn�؋WC��ז	�c���h
 韩国电台,ebs tune in,,否,,1,0,TimeoutError: timed out
 韩国电台,eTBS,,否,,1,404,
 韩国电台,FM 95.1 TBS fm,,否,,1,404,
-韩国电台,Fred Film Radio(한국어),,是,https://s10.webradio-hosting.com/proxy/fredradiokr/stream,1,200,���d' #3a�cR:�[0e:@�q���`�k���L�*:����o��YMc9�Z �9x�E�  �ȩ���x0�9a�p�9?d�O��>	�d>T;Yڒչ��]��������/]��K
+韩国电台,Fred Film Radio(한국어),,是,https://s10.webradio-hosting.com/proxy/fredradiokr/stream,1,200,���d'·#3a�c··R:�[·0e:·@�q���`�k��·�L�*:��·��o��YMc9�Z ·�·9x�E�  ·�·ȩ���x0�9a�p�9?d·�O��·>·	·�d>T·;Yڒչ·�·�]����·����/]��K
 韩国电台,GugakFM,,是,https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/chunklist_w253831608.m3u8,1,200,#EXTM3U #EXT-X-VERSION:3 #EXT-X-TARGETDURATION:11 #EXT-X-MEDIA-SEQUENCE:67439 #EXT-X-DISCONTINUITY-SEQUENCE:0 #EXTINF:9.
 韩国电台,gukak,,是,http://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-STREAM-INF:BANDWIDTH=194933,CODECS=""mp4a.40.2"" chunklist_w171203866.m3u8 "
 韩国电台,Gwangju Foreign Language Network 98.7 - English,,否,,1,0,TimeoutError: timed out
@@ -643,9 +623,8 @@ aa�$o�X1,5�"")@q؀9���""<ڱ�Q�cn�؋WC��ז	�c���h
 韩国电台,KBS Classic FM,,否,,1,0,ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
 韩国电台,KBS Cool FM,,否,,1,0,ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
 韩国电台,KNN부산 Power FM,,否,,1,0,TimeoutError: timed out
-韩国电台,Listen.moe (K-Pop),,是,https://listen.moe/kpop/fallback,1,200,"�x��
-���NIl�o�5��^�'nU[�<jS�ݯ����)/����n�O 4�����C�n�G����� ""ɬ 4�%�0��������4P4I�2������q!�r����u��b	���"
-韩国电台,Listen.moe Kpop,,是,https://listen.moe/kpop/stream,1,200,OggS         k�0�    T�:OpusHead  ��     OggS          k�0�   �H+�OpusTags   tinyice-opus    OggS  �      k�0
+韩国电台,Listen.moe (K-Pop),,是,https://listen.moe/kpop/fallback,1,200,"�x��·���NI···l�o�5��·^�'nU[�<jS�ݯ����)/����n�·O 4�����C�n�G�����·""ɬ·4�%·�0�������·�·4P4·I�2�·��·���q·!�r·���·�u��b	·���"
+韩国电台,Listen.moe Kpop,,是,https://listen.moe/kpop/stream,1,200,OggS··········k�0�·····T�:··OpusHead····��·····OggS··········k�0�····�H+�··OpusTags····tinyice-opus····OggS··�·······k�0
 韩国电台,MBC FM,,否,,1,0,ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
 韩国电台,MBC FM4U,,否,,1,0,ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
 韩国电台,MBC충북 FM4U,,是,http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-ALLOW-CACHE:NO #EXT-X-TARGETDURATION:11 #EXT-X-MEDIA-SEQUENCE:904585 #EXTINF:9.983, medi"
@@ -661,9 +640,7 @@ aa�$o�X1,5�"")@q؀9���""<ڱ�Q�cn�؋WC��ז	�c���h
 韩国电台,TJB 파워 FM (POWER FM),,否,,1,0,TimeoutError: timed out
 韩国电台,WBS 원음방송,,否,,1,0,TimeoutError: [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。
 韩国电台,YTN 라디오,,否,,1,0,gaierror: [Errno 11001] getaddrinfo failed
-韩国电台,마포FM,,是,http://115.85.182.39/mapofm?type=.mp3,1,200,"��p�� L�y��BC	psX8�K0
-� ��%����V)+aW�d?��������W ��]4���GCh�`��R���
-|��p_�<�)�T�8���)1i�|�m�Q��������X��"
+韩国电台,마포FM,,是,http://115.85.182.39/mapofm?type=.mp3,1,200,"��p·�·� ·L�y��BC	psX8·�K0�··��%����V)+aW�d?��������W ·��·]4���GCh·�`�·�R���|��p_�<�)�T�8���)1i�|�·m·�Q����·�··���X·�·�"
 韩国电台,명품,,是,http://jun28w.saycast.com/,1,200,"<!doctype html> <html lang=""ko"" data-n-head=""%7B%22lang%22:%7B%221%22:%22ko%22%7D%7D"">   <head >     <title>세이클럽</title>"
 韩国电台,안동MBC AM,,是,http://andong.webcasting.co.kr:1935/live/amlive/playlist.m3u8,1,200,"#EXTM3U #EXT-X-VERSION:3 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=36634,CODECS=""mp4a.40.2"" chunklist_w108347413.m3u8 "
 韩国电台,황금,,是,http://xmfhxm.saycast.com/,1,200,"<!doctype html> <html lang=""ko"" data-n-head=""%7B%22lang%22:%7B%221%22:%22ko%22%7D%7D"">   <head >     <title>세이클럽</title>"
