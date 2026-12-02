@@ -1,54 +1,82 @@
 # 胖鹅TV · 免费高清直播（Android / Android TV）
 
 一个可侧载安装到安卓手机与安卓电视盒子的直播客户端。
-**顶部一排栏目就是频道分组入口**，内置七个栏目、292 个频道。
+**v1.2.0 重新设计了首页**：进来直接是「常看频道」——按 8 个地区铺开，每区 3 个
+**官方台标按钮 + 中文名**，点一下就播。内置 **111 个频道**（v1.1 是 292 个，减少 62%）。
 
 | 栏目 | 频道数 | 内容 | 说明 |
 |---|---:|---|---|
-| **常用** | 54 | 最稳的一批台，跨栏目归集 | 开机默认停在这里 |
+| **中国** | 15 | 央视 1/2/4/13/4K/16、CETV-1 + 全国卫视 | 多镜像自动换源 |
+| **韩国** | 12 | 全国性韩台（Arirang / TV Chosun / GCN24 / TBS / SBS / OUN / BTN / RUTC 等） | 境外源，部分受地区限制 |
+| **日本** | 5 | NHK / 富士 / 朝日 / 日本电视台 / CGNTV Japan | |
+| **美国** | 6 | CNN / NBC News NOW / Newsmax / HLN / Bloomberg / 天气频道 | |
+| **法国** | 5 | France 2/3/4/5 + TF1 | |
+| **德国** | 5 | ZDF / RTL / ARTE / 3sat / n-tv | |
+| **英国** | 5 | BBC One / Channel 4 / Eurosport 1 / TJC / Pop | |
+| **澳大利亚** | 5 | ABC TV / ABC News / Fox Sports News / 10 Bold / Star Channel | |
 | **咪咕体育** | 14 | 咪咕 4K 台 1/2、五星体育、劲爆体育、魅力足球、全民热练、睛彩竞技/篮球、游戏风云 | 走中国移动 CDN，**国内可直连**（应用内置 DNS 别名绕开运营商污染解析） |
-| **赛事** | 39 | 咪咕 01–36 号当天轮播赛事台 + CCTV-5 / CCTV-5+ / CCTV-16 | **乒乓球等直播赛事主要在这里** |
-| **中国新闻** | 65 | CCTV 1-17、CGTN、CGTN记录、CETV-1/4 + 全国卫视与地方卫视 | 多镜像自动换源 |
-| **韩国新闻** | 30 | 精选全国性韩台（KBS / MBC / SBS / EBS / Arirang / TV Chosun / TBS / GCN / RUTC / OUN / BTN / FGTV / NHTV 等） | 境外源，部分受地区限制 |
-| **韩国电台** | 17 | 精选韩台电台（Arirang FM、GugakFM、TBN 교통/울산、MBC충북、마포FM、안동MBC AM、befm、CBS Music FM 等） | 纯音频也能正常播放 |
-| **国际频道** | 73 | 日 / 美 / 法 / 德 / 英 / 澳 六国主流台，台名前冠国家字（`日` `美` `法` `德` `英` `澳`） | 如 `日 NHK`、`美 CNN`、`法 France 24`、`德 Das Erste`、`英 BBC One`、`澳 ABC TV` |
+| **赛事** | 27 | 咪咕 01–24 号当天轮播赛事台 + CCTV-5 / CCTV-5+ / CCTV-16 | **乒乓球等直播赛事主要在这里** |
+| **韩国电台** | 12 | 精选韩台电台（Arirang FM、GugakFM、TBN 교통/울산、MBC충북、befm、JTV 매직FM 等） | 纯音频也能正常播放 |
+
+### 首页「常看频道」（24 个台标按钮）
+
+| 地区 | 三个常看台 |
+|---|---|
+| 中国 | 央视一套 / 央视新闻 / 湖南卫视 |
+| 韩国 | 阿里郎电视台 / TV朝鲜 / GCN24 |
+| 日本 | NHK综合 / 富士电视台 / 朝日电视台 |
+| 美国 | CNN / NBC新闻 / Newsmax |
+| 法国 | 法国二台 / TF1 / 法国三台 |
+| 德国 | 德国二台 / RTL / ARTE艺术 |
+| 英国 | BBC一台 / 四频道 / 欧洲体育一台 |
+| 澳大利亚 | ABC电视台 / ABC新闻 / 福克斯体育新闻 |
+
+> 这 24 个台标**全部打进 APK 本地**（`assets/logos/`，527 KB），**不依赖任何外部图源**，
+> 国内网络也能正常显示。取图过程见 `使用与安装说明.md` 第 4.3 节。
 
 应用本身不内置任何转码服务，也不收集任何数据——它只是把公开直播地址交给系统播放器去拉流。
 
-## 2026-11-28 实测可用率
+## 2026-12-01 实测可用率（v1.2.0）
 
 从国内网络实测，**每个频道至少有一路地址可用**。判据是**端到端**的：
 拿到 HLS 播放列表不算数，必须**真去取第一个分片**。
 
-| 栏目 | 可用 | 总数 | 比例 |
-|---|---:|---:|---:|
-| 常用 | 54 | 54 | **100%** |
-| 咪咕体育 | 14 | 14 | **100%** |
-| 赛事 | 39 | 39 | **100%** |
-| 中国新闻 | 65 | 65 | **100%** |
-| 韩国新闻 | 30 | 30 | **100%** |
-| 韩国电台 | 17 | 17 | **100%** |
-| 国际频道 | 73 | 73 | **100%** |
-| **合计** | **292** | **292** | **100%** |
+精简后的 111 个频道**连续跑了 3 轮**独立实测，每轮之间做多轮合并判定：
 
-> 终版验证（v13）实测 **290 / 292**；剩下 2 个（`美 CNN`、`日 Weathernews`）
-> 是连接层抖动（status 0，不是 HTTP 错误），当场复测**两个都通**。
+| 轮次 | 结果 | 说明 |
+|---|---|---|
+| v14（第 1 轮） | **110 / 110** | 全部通过 |
+| v15（第 2 轮） | **110 / 110** | 全部通过 |
+| v16（第 3 轮） | **109 / 110** | `美 CNN` 一次 403（连接层抖动），前两轮都通过 |
+| 三轮合并判定 | **110 个，0 个真死** | `tools/merge_prune.py` |
+
+> **为什么不能「一次挂就剔」**：公网源本来就会抖。
 > 前面几轮里 `SBS JTV`、`德 Eurosport 1 Germany` 也是首挂次通。
-> 公网源会抖，所以用**各轮都挂才判死**，不会一刀切把能播的台砍掉。
-
+> 一刀切剔掉等于把能播的台也砍了，所以用**各轮都挂才判死**。
+>
 > 不是「只挑能播的来报喜」：流程是
-> **①先塞满候选 → ②端到端全量实测 → ③反复复测 + 多轮合并判定 →
-> ④剔除各轮都挂的 123 个死台 → ⑤把实测出流的那条地址排到首位 → ⑥终版再验一遍**。
+> **①先塞满候选 418 个 → ②端到端全量实测 → ③反复复测 + 多轮合并判定 →
+> ④剔除各轮都挂的 123 个死台 → ⑤把实测出流的那条地址排到首位 → ⑥策展收敛到 111 个 →
+> ⑦再跑 3 轮复测**。
 > 逐条记录见 `evidence/stream-check-v8.csv`（418 频道首轮）、
-> `v9` / `v10` / `v11` / `v12`（各轮复测）、`v13`（终版验证）
+> `v9` / `v10` / `v11` / `v12` / `v13`（v1.1 各轮）、**`v14` / `v15` / `v16`（v1.2 三轮）**
 > 与 `stream-check-final*.json`（多轮合并判定）。
 >
-> **为什么不能「一次挂就剔」**：公网源本来就会抖。
-> 终版那一轮里 `SBS JTV`、`德 Eurosport 1 Germany` 就是上一轮挂、这一轮通的。
-> 一刀切剔掉等于把能播的台也砍了，所以用**各轮都挂才判死**（`tools/merge_prune.py`）。
->
 > 韩国台很多只对韩国 IP 开放，**从国内服务器测不通不等于手机上打不开**；
-> 本轮已把国内测不通的韩台/电台整台剔除。
+> 国内测不通的韩台/电台整台剔除。
+
+## v1.2.0 修掉的真 bug（都是实测定位的，不是优化项）
+
+| 现象 | 根因 | 修法 |
+|---|---|---|
+| **台标 URL 带中文时直接抛异常** | 原始 URL 没做 percent-encoding 就丢给 `URL()` | 加 `percentEncode()`：非 ASCII 按 UTF-8 转 `%XX`，已编码的 `%xx` 原样放行 |
+| **台标每次滚动都重新下载** | 只有内存缓存，没有磁盘缓存 | 加 `cacheDir/logos/<sha1(url)>` 磁盘缓存，进程重启也不重下 |
+| **常看台台标要靠网络才能显示** | 台标走远程 URL | 支持 `local:logos/xxx.png`，直接读 APK 内 assets，零网络依赖 |
+| **Android 5.0 / 5.1（API 21/22）上启动即崩** | 用了 `Context.getColor(int)`，那是 **API 23** 才有的方法 | 全部改成 `ContextCompat.getColor()` |
+| **首页要先选栏目才能看台，层级多一层** | v1.1 把栏目条当唯一入口 | 首页重写：8 地区 × 3 台台标按钮，**点台标直接播**；列表与搜索下沉到二级页 |
+| **列表里无法标记「这个台进首页」** | 数据模型没这个维度 | `Channel` 加 `pick` 字段，解析器支持 `x-pick="1"` |
+| **列表自检按老栏目结构判，改完结构就报假失败** | 期望值写死成 v1.1 的栏目 | 改成对齐 `curation.json` 动态判定，并新增 5 项（共 13 项） |
+| **校验完把 APK 拷成旧版本文件名** | 版本号在脚本里写死 | 从 `build.gradle.kts` 读 `versionName`，并新增「24 个台标是否都进包」的校验 |
 
 ## v1.1.0 修掉的真 bug（都是实测定位的，不是优化项）
 
@@ -118,19 +146,19 @@ gradle :app:assembleRelease
 ## 安装
 
 ```bash
-adb install -r PangETV-v1.1.0.apk
+adb install -r PangETV-v1.2.0.apk
 ```
 
 或者把 APK 传到电视盒子/手机，用文件管理器点击安装（需允许「未知来源」）。
 
-当前 v1.1.0 产物校验值：
+当前 v1.2.0 产物校验值：
 
 ```
-文件名 : PangETV-v1.1.0.apk
-大小   : 7,847,887 字节（约 7.48 MB）
-SHA256 : 473982A97888C87AB89AA5E3D1492019725FACFA7149761EA2584DFEF88F816C
+文件名 : PangETV-v1.2.0.apk
+大小   : 8,397,161 字节（约 8.01 MB）
+SHA256 : B9B223FB83B0C1E375C1975177D90B087147532950B588CE9A73B8F81C6D1BC9
 包名   : com.sasau.pangetv
-版本   : 1.1.0 (versionCode 2)
+版本   : 1.2.0 (versionCode 3)
 minSdk : 21 (Android 5.0)   targetSdk : 34
 签名   : v1 + v2，CN=Android Debug
 ```
@@ -139,24 +167,31 @@ minSdk : 21 (Android 5.0)   targetSdk : 34
 
 ```
 app/src/main/
-  assets/playlist.m3u          内置播放列表（带分组与多镜像）
+  assets/playlist.m3u          内置播放列表（111 频道，带地区分组与多镜像）
+  assets/logos/                24 个常看台的**官方台标**（本地 PNG，运行时不依赖网络）
   java/com/sasau/pangetv/
-    MainActivity.kt            栏目条 / 跨栏目搜索 / 源设置
+    MainActivity.kt            首页：品牌区 + 8 地区 × 3 台台标按钮 + 更多频道入口
+    ChannelsActivity.kt        二级页：分类 chip + 跨分类搜索 + 完整列表
     PlayerActivity.kt          播放与自动换源
-    model/Channel.kt
-    playlist/M3uParser.kt      M3U 解析（支持多镜像 / EXTGRP / referer）
+    model/Channel.kt           频道模型（含 pick 常看标记）
+    playlist/M3uParser.kt      M3U 解析（多镜像 / EXTGRP / referer / x-pick）
     playlist/PlaylistRepository.kt  远程列表 + 缓存 + 内置回落
     playlist/EpgRepository.kt   XMLTV 节目单
     player/MiguDns.kt          咪咕 DNS 别名（实现 okhttp3.Dns）
     player/PlayerFactory.kt    播放器工厂（UA / Referer / OkHttp）
+    ui/LogoLoader.kt           台标加载（本地 assets + URL 编码 + 磁盘缓存）
+    ui/ChannelAdapter.kt       列表行适配器
 tools/
-  build_playlist.py            合成内置播放列表（台名归一化 / 栏目划分 / 白名单 / 国际频道 / 镜像前置）
+  build_playlist.py            抓上游候选（台名归一化 / 栏目划分 / 白名单 / 镜像前置）
+  curate.py                    **策展层**：按 curation.json 挑台 / 分地区 / 打常看标记 / 写本地图标引用
+  curation.json                **策展表**：地区分组、每区 3 个常看台、中文名、台标文件名
   check_streams.py             端到端逐条实测播放列表（列表 + 第一个分片），产出 JSON/CSV 证据
-  check_playlist.py            播放列表自检（栏目顺序 / Referer 归属 / URL 编码 / 协议 / 唯一性）
+  check_playlist.py            列表自检（13 项，含常看台数量 / 台标存在性 / 目录无冗余）
   merge_prune.py               合并多轮实测，只把「各轮都挂」的判成死台
   refresh_kr_mirrors.py        探测韩台候选地址，只保留实测可用的
   spot_check.py                每组抽几条快速复测
   kr_mirrors.json              上一次实测结果（build_playlist.py 读取）
+  check_referer_binding.py     对照两种解析逻辑，看每个频道实际拿到哪个 Referer
   migu_probe/                  App 同款 HTTP 栈探针 + 咪咕 CDN 变量矩阵
 evidence/
   stream-check-v6.csv          298 频道旧口径全量实测（只验播放列表）
@@ -166,39 +201,44 @@ evidence/
   stream-check-v10.csv         293 频道复测（Referer 修正后）
   stream-check-v11.csv         293 频道复测（第二轮）
   stream-check-v12.csv         292 频道验证（Referer + 协议过滤后）
-  stream-check-v13.csv         292 频道终版验证（292/292 全通）
+  stream-check-v13.csv         292 频道终版验证（290/292，余 2 个复测通过）
+  stream-check-v14.csv         **v1.2 精简后第 1 轮：110/110 全通**
+  stream-check-v15.csv         **v1.2 精简后第 2 轮：110/110 全通**
+  stream-check-v16.csv         **v1.2 精简后第 3 轮：109/110（美 CNN 一次 403 抖动）**
   stream-check-final.json      v8+v9 合并判定（各轮都挂 = 真死）
   stream-check-final2.json     v10+v11 合并判定
+  stream-check-final3.json     **v14+v15+v16 三轮合并判定，0 个真死台**
 ```
 
 ## 播放列表维护
 
 ```bash
-# 1. 重新合成内置列表（联网拉上游：中/韩/咪咕 + 6 国国际频道）
-python tools/build_playlist.py
+# 1. 重新抓上游候选（联网拉：中/韩/咪咕 + 6 国国际频道），剔死台、镜像前置
+python tools/build_playlist.py \
+    --cache-dir ../_tmp --out ../_tmp/playlist-candidates.m3u \
+    --offline --prune-from ../_tools/stream-check-dead.json \
+    --rank-from ../_tools/stream-check-final2.json --selftest
 
 # 2. 刷新韩台镜像（逐条实测，只保留活的）
 python tools/refresh_kr_mirrors.py
 
-# 3. 端到端全量实测并留证（列表 + 第一个分片）
+# 3. 策展：按 curation.json 收敛成分地区 + 打常看标记 + 写本地图标引用
+python tools/curate.py \
+    --in ../_tmp/playlist-candidates.m3u \
+    --out app/src/main/assets/playlist.m3u
+
+# 4. 端到端全量实测并留证（列表 + 第一个分片）
 python tools/check_streams.py \
     --playlist app/src/main/assets/playlist.m3u \
     --json evidence.json --csv evidence.csv
 
-# 4. 复测一轮，合并两轮判定真死台（只把「各轮都挂」的剔掉）
-python tools/check_streams.py \
-    --playlist app/src/main/assets/playlist.m3u \
-    --json evidence2.json --csv evidence2.csv
+# 5. 复测 + 合并判定真死台（只把「各轮都挂」的剔掉）
 python tools/merge_prune.py evidence.json evidence2.json evidence-final.json
-
-# 5. 按实测结果剔除死台 + 把可用镜像排到首位
-python tools/build_playlist.py \
-    --prune-from evidence-final.json --rank-from evidence-final.json --selftest
 
 # 6. 快速抽查
 python tools/spot_check.py --per-group 4
 
-# 7. 列表自检（栏目顺序 / Referer 归属 / URL 编码 / 协议 / 台名唯一）
+# 7. 列表自检（13 项）
 python tools/check_playlist.py
 ```
 

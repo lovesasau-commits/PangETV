@@ -12,3 +12,7 @@ captures/
 *.class
 __pycache__/
 _push*.json
+
+# 常看频道台标是二进制，仓里以 base64 存 tools/logos.json，
+# 构建前用 tools/logos_assets.py restore 解回来。
+app/src/main/assets/logos/
