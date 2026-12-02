@@ -1,75 +1,47 @@
 package com.sasau.pangetv
 
+import android.content.Intent
 import android.os.Bundle
-import android.text.Editable
-import android.text.TextWatcher
-import android.view.KeyEvent
+import android.view.LayoutInflater
 import android.view.View
 import android.widget.LinearLayout
-import android.widget.PopupMenu
 import android.widget.TextView
-import android.widget.Toast
-import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.lifecycleScope
-import androidx.recyclerview.widget.LinearLayoutManager
 import com.sasau.pangetv.databinding.ActivityMainBinding
 import com.sasau.pangetv.model.Channel
-import com.sasau.pangetv.model.Programme
-import com.sasau.pangetv.playlist.EpgRepository
 import com.sasau.pangetv.playlist.PlaylistRepository
-import com.sasau.pangetv.ui.ChannelAdapter
-import com.sasau.pangetv.ui.Row
+import com.sasau.pangetv.ui.LogoLoader
 import kotlinx.coroutines.launch
 
 /**
- * 首页。
+ * 首页（v1.2.0）。
  *
- * 交互约定（v1.1）：
- *  - 顶部 tab 是**唯一的频道分组入口**，默认落在「常用」；
- *  - tab 必须能被遥控器 D-pad 拿到焦点（focusable + focusableInTouchMode），
- *    左右键切栏目，上下键进列表；
- *  - 列表不再按分组重复插标题行（栏目已经在 tab 上说明了），少一层滚动；
- *  - 搜索时跨全部栏目找，清空搜索才回到当前栏目。
+ * 交互约定：
+ *  - 进来就是主页引导：品牌区 + 「常看频道」+ 「更多频道」，**没有中间栏目层**；
+ *  - 常看频道按地区铺开，每个地区 3 个，官方台标按钮 + 中文名，点一下直接播；
+ *  - 「全部频道」进二级页，那里才有分类 chip 与搜索。
+ *
+ * 遥控器：台标卡片可聚焦，上下键在卡片之间走，左右键在同一地区的 3 个台之间走。
  */
 class MainActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityMainBinding
     private val repo by lazy { PlaylistRepository(this) }
-    private val adapter by lazy { ChannelAdapter { ch -> PlayerActivity.start(this, ch) } }
+    private lateinit var logoLoader: LogoLoader
 
     private var all: List<Channel> = emptyList()
-    private var epg: Map<String, List<Programme>> = emptyMap()
-    private var groups: List<String> = emptyList()
-    private var selectedGroup: String? = null
-    private var query: String = ""
+    private var sourceLabel: String = ""
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        logoLoader = LogoLoader(this)
 
-        binding.rvChannels.layoutManager = LinearLayoutManager(this)
-        binding.rvChannels.adapter = adapter
-
-        binding.etSearch.addTextChangedListener(object : TextWatcher {
-            override fun beforeTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) = Unit
-            override fun onTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) = Unit
-            override fun afterTextChanged(s: Editable?) {
-                query = s?.toString()?.trim().orEmpty()
-                render()
-            }
-        })
-
-        binding.btnMenu.setOnClickListener { showMenu(it) }
-
+        binding.btnAll.setOnClickListener { openChannels(null) }
         loadChannels()
-    }
-
-    override fun onResume() {
-        super.onResume()
-        if (all.isNotEmpty()) render()
     }
 
     private fun loadChannels() {
@@ -77,156 +49,102 @@ class MainActivity : AppCompatActivity() {
         binding.tvEmpty.visibility = View.GONE
         lifecycleScope.launch {
             val (label, list) = repo.load()
+            sourceLabel = label
             all = list
-            binding.tvSource.text = label
-            groups = list.map { it.group }.distinct()
-            selectedGroup = pickDefaultGroup()
-            buildTabs()
-            render()
+            renderHome()
             binding.progress.visibility = View.GONE
-            focusSelectedTab()
+        }
+    }
 
-            // 节目单后台拉取，失败无所谓
-            val map = EpgRepository.load(this@MainActivity)
-            if (map.isNotEmpty()) {
-                epg = map
-                render()
+    private fun renderHome() {
+        val container = binding.regionContainer
+        container.removeAllViews()
+
+        val picks = all.filter { it.pick }
+        binding.tvEmpty.visibility = if (picks.isEmpty()) View.VISIBLE else View.GONE
+
+        val byGroup = picks.groupBy { it.group }
+        for ((region, en) in REGIONS) {
+            val channels = byGroup[region]?.take(3) ?: continue
+            container.addView(buildRegionHeader(region, en))
+            container.addView(buildChannelRow(channels))
+        }
+
+        buildCategoryRow()
+        binding.tvFooter.text = getString(R.string.home_footer, sourceLabel, all.size)
+    }
+
+    private fun buildRegionHeader(region: String, en: String): View {
+        val view = LayoutInflater.from(this)
+            .inflate(R.layout.item_region_header, binding.regionContainer, false)
+        view.findViewById<TextView>(R.id.tvRegion).text = region
+        view.findViewById<TextView>(R.id.tvRegionEn).text = en
+        return view
+    }
+
+    private fun buildChannelRow(channels: List<Channel>): View {
+        val row = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            layoutParams = LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT
+            )
+        }
+        channels.forEach { ch ->
+            val card = LayoutInflater.from(this)
+                .inflate(R.layout.item_pick_channel, row, false)
+            card.findViewById<TextView>(R.id.tvName).text = ch.name
+            logoLoader.load(ch.logo, card.findViewById(R.id.ivLogo), R.drawable.ic_channel_placeholder)
+            card.setOnClickListener { PlayerActivity.start(this, ch) }
+            row.addView(card)
+        }
+        return row
+    }
+
+    /** 底部「更多频道」：每个分类一个 chip，点进二级页并预选该分类。 */
+    private fun buildCategoryRow() {
+        val box = binding.categoryContainer
+        box.removeAllViews()
+        val regionNames = REGIONS.map { it.first }
+        val groups = all.map { it.group }.distinct().filter { it !in regionNames }
+        for ((i, g) in groups.withIndex()) {
+            val chip = TextView(this).apply {
+                text = g
+                setTextColor(ContextCompat.getColor(this@MainActivity, R.color.fg))
+                textSize = 13f
+                setPadding(dp(16), dp(9), dp(16), dp(9))
+                background = getDrawable(R.drawable.bg_chip)
+                isFocusable = true
+                isFocusableInTouchMode = true
+                setOnClickListener { openChannels(g) }
+                layoutParams = LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.WRAP_CONTENT,
+                    LinearLayout.LayoutParams.WRAP_CONTENT
+                ).apply { if (i > 0) marginStart = dp(8) }
             }
+            box.addView(chip)
         }
     }
 
-    /** 默认进「常用」；没有就退到第一个栏目。 */
-    private fun pickDefaultGroup(): String? {
-        if (groups.isEmpty()) return null
-        val fav = groups.firstOrNull { it.contains("常用") }
-        return fav ?: groups.first()
-    }
-
-    private fun buildTabs() {
-        binding.tabGroup.removeAllViews()
-        for (g in groups) {
-            val tv = TextView(this)
-            tv.text = g
-            tv.setPadding(dp(16), dp(7), dp(16), dp(7))
-            tv.setTextColor(ContextCompat.getColorStateList(this, R.color.tab_text))
-            tv.setBackgroundResource(R.drawable.tab_bg)
-            // 遥控器 D-pad 要能走到 tab 上：之前这里漏了 focusable，顶部选项点不动
-            tv.isFocusable = true
-            tv.isFocusableInTouchMode = true
-            tv.isSelected = g == selectedGroup
-            tv.setOnClickListener { selectGroup(g) }
-            tv.setOnKeyListener { _, keyCode, event ->
-                if (keyCode == KeyEvent.KEYCODE_DPAD_UP && event.action == KeyEvent.ACTION_DOWN) {
-                    // 上下键：从列表回到栏目条
-                    tv.requestFocus()
-                    true
-                } else {
-                    false
-                }
-            }
-            binding.tabGroup.addView(tv)
-        }
-    }
-
-    private fun selectGroup(g: String) {
-        selectedGroup = g
-        buildTabs()
-        render()
-        focusSelectedTab()
-    }
-
-    private fun focusSelectedTab() {
-        val idx = groups.indexOf(selectedGroup)
-        if (idx < 0) return
-        binding.tabGroup.post {
-            binding.tabGroup.getChildAt(idx)?.requestFocus()
-        }
-    }
-
-    private fun render() {
-        val filtered: List<Channel>
-        if (query.isEmpty()) {
-            filtered = all.filter { it.group == selectedGroup }
-        } else {
-            // 搜索跨全部栏目；「常用」里的台是别的栏目的副本，按台名去重免得出现两行
-            val seen = HashSet<String>()
-            filtered = all.filter {
-                it.name.contains(query, ignoreCase = true) ||
-                        it.group.contains(query, ignoreCase = true) ||
-                        (it.tvgId?.contains(query, ignoreCase = true) == true)
-            }.filter { seen.add(it.name) }
-        }
-        val rows = filtered.map { Row.Item(it, EpgRepository.now(epg, it)) }
-        adapter.submit(rows)
-        binding.tvEmpty.visibility = if (rows.isEmpty()) View.VISIBLE else View.GONE
-        binding.tvEmpty.text = getString(
-            if (query.isEmpty()) R.string.empty_list else R.string.empty_search)
-        binding.tvGroupInfo.text = if (query.isEmpty()) {
-            getString(R.string.group_info, selectedGroup ?: "", rows.size)
-        } else {
-            getString(R.string.group_info_search, query, rows.size)
-        }
-    }
-
-    private fun showMenu(anchor: View) {
-        val menu = PopupMenu(this, anchor)
-        menu.menu.add(0, 1, 0, getString(R.string.menu_reload))
-        menu.menu.add(0, 2, 1, getString(R.string.menu_source))
-        menu.menu.add(0, 3, 2, getString(R.string.menu_about))
-        menu.setOnMenuItemClickListener { item ->
-            when (item.itemId) {
-                1 -> {
-                    loadChannels()
-                    true
-                }
-                2 -> {
-                    showSourceDialog()
-                    true
-                }
-                3 -> {
-                    showAbout()
-                    true
-                }
-                else -> false
-            }
-        }
-        menu.show()
-    }
-
-    private fun showSourceDialog() {
-        val input = android.widget.EditText(this).apply {
-            setText(repo.remoteUrl())
-            setHint(getString(R.string.dlg_source_hint))
-            setPadding(dp(16), dp(12), dp(16), dp(4))
-        }
-        val wrap = LinearLayout(this).apply { addView(input) }
-        AlertDialog.Builder(this)
-            .setTitle(R.string.dlg_source_title)
-            .setView(wrap)
-            .setPositiveButton(R.string.action_save) { _, _ ->
-                repo.setRemoteUrl(input.text.toString())
-                loadChannels()
-            }
-            .setNeutralButton(R.string.action_reset) { _, _ ->
-                repo.setRemoteUrl("")
-                loadChannels()
-            }
-            .setNegativeButton(R.string.action_cancel, null)
-            .show()
-    }
-
-    private fun showAbout() {
-        val version = try {
-            packageManager.getPackageInfo(packageName, 0).versionName ?: "1.1.0"
-        } catch (_: Exception) {
-            "1.1.0"
-        }
-        AlertDialog.Builder(this)
-            .setTitle(R.string.app_name)
-            .setMessage(getString(R.string.about_body, version))
-            .setPositiveButton(R.string.action_ok, null)
-            .show()
+    private fun openChannels(group: String?) {
+        val intent = Intent(this, ChannelsActivity::class.java)
+        if (group != null) intent.putExtra(ChannelsActivity.EXTRA_GROUP, group)
+        startActivity(intent)
     }
 
     private fun dp(v: Int): Int = (v * resources.displayMetrics.density).toInt()
+
+    companion object {
+        /** 首页地区顺序（8 个地区，每区 3 个常看台）。 */
+        private val REGIONS = listOf(
+            "中国" to "CHINA",
+            "韩国" to "SOUTH KOREA",
+            "日本" to "JAPAN",
+            "美国" to "UNITED STATES",
+            "法国" to "FRANCE",
+            "德国" to "GERMANY",
+            "英国" to "UNITED KINGDOM",
+            "澳大利亚" to "AUSTRALIA"
+        )
+    }
 }
