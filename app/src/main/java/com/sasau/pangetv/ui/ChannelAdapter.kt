@@ -16,6 +16,7 @@ sealed class Row {
 }
 
 class ChannelAdapter(
+    private val logoLoader: LogoLoader,
     private val onClick: (Channel) -> Unit
 ) : RecyclerView.Adapter<RecyclerView.ViewHolder>() {
 
@@ -67,7 +68,7 @@ class ChannelAdapter(
         fun bind(row: Row.Item) {
             val ch = row.channel
             name.text = ch.name
-            LogoLoader.load(ch.logo, logo, R.drawable.ic_launcher)
+            logoLoader.load(ch.logo, logo, R.drawable.ic_channel_placeholder)
             if (row.now != null) {
                 now.visibility = View.VISIBLE
                 now.text = "正在播出：${row.now.title}"
