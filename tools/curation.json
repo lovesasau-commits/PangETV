@@ -1,0 +1,173 @@
+{
+  "note": "胖鹅TV v1.2.0 频道策展表。id = 上游候选清单里的台名（build_playlist.py 产出）；cn = 中文显示名；pick = 首页「常看频道」专区；logo = 打进 APK 的台标文件名（只给 pick 用）。",
+  "regions": [
+    {
+      "key": "中国",
+      "channels": [
+        {"id": "CCTV-1 综合", "cn": "央视一套", "pick": true, "logo": "cn_cctv1.png"},
+        {"id": "CCTV-13 新闻", "cn": "央视新闻", "pick": true, "logo": "cn_cctv13.png"},
+        {"id": "湖南卫视", "cn": "湖南卫视", "pick": true, "logo": "cn_hunan.png"},
+        {"id": "CCTV-4 中文国际", "cn": "央视四套"},
+        {"id": "CCTV-2 财经", "cn": "央视财经"},
+        {"id": "CETV-1", "cn": "中国教育一台"},
+        {"id": "CCTV-4K 超高清", "cn": "央视超高清"},
+        {"id": "浙江卫视", "cn": "浙江卫视"},
+        {"id": "东方卫视", "cn": "东方卫视"},
+        {"id": "江苏卫视", "cn": "江苏卫视"},
+        {"id": "北京卫视", "cn": "北京卫视"},
+        {"id": "广东卫视", "cn": "广东卫视"},
+        {"id": "深圳卫视", "cn": "深圳卫视"},
+        {"id": "山东卫视", "cn": "山东卫视"},
+        {"id": "四川卫视", "cn": "四川卫视"}
+      ]
+    },
+    {
+      "key": "韩国",
+      "channels": [
+        {"id": "Arirang TV", "cn": "阿里郎电视台", "pick": true, "logo": "kr_arirang.png"},
+        {"id": "TV Chosun", "cn": "TV朝鲜", "pick": true, "logo": "kr_tvchosun.png"},
+        {"id": "GCN24 Korean", "cn": "GCN24", "pick": true, "logo": "kr_gcn24.png"},
+        {"id": "Arirang TV UN", "cn": "阿里郎UN"},
+        {"id": "TV Chosun 2", "cn": "TV朝鲜2"},
+        {"id": "TBS Seoul", "cn": "TBS首尔"},
+        {"id": "SBS JTV", "cn": "SBS首尔"},
+        {"id": "OUN", "cn": "开放大学频道"},
+        {"id": "BTN TV", "cn": "佛诞电视台"},
+        {"id": "RUTC TV", "cn": "韩国农村频道"},
+        {"id": "CJ OnStyle", "cn": "CJ时尚"},
+        {"id": "EBS TV-i", "cn": "EBS青少年"}
+      ]
+    },
+    {
+      "key": "日本",
+      "channels": [
+        {"id": "日 NHK General TV JOJG-DTV", "cn": "NHK综合", "pick": true, "logo": "jp_nhk.png"},
+        {"id": "日 Fuji TV", "cn": "富士电视台", "pick": true, "logo": "jp_fuji.png"},
+        {"id": "日 TV Asahi", "cn": "朝日电视台", "pick": true, "logo": "jp_tvasahi.png"},
+        {"id": "日 Nippon TV", "cn": "日本电视台"},
+        {"id": "日 CGNTV Japan", "cn": "CGNTV日本"}
+      ]
+    },
+    {
+      "key": "美国",
+      "channels": [
+        {"id": "美 CNN", "cn": "CNN", "pick": true, "logo": "us_cnn.png"},
+        {"id": "美 NBC News NOW", "cn": "NBC新闻", "pick": true, "logo": "us_nbcnews.png"},
+        {"id": "美 Newsmax 2", "cn": "Newsmax", "pick": true, "logo": "us_newsmax.png"},
+        {"id": "美 HLN", "cn": "HLN新闻"},
+        {"id": "美 Bloomberg TV", "cn": "彭博财经"},
+        {"id": "美 The Weather Channel", "cn": "天气频道"}
+      ]
+    },
+    {
+      "key": "法国",
+      "channels": [
+        {"id": "法 France 2", "cn": "法国二台", "pick": true, "logo": "fr_france2.png"},
+        {"id": "法 TF1", "cn": "TF1", "pick": true, "logo": "fr_tf1.png"},
+        {"id": "法 France 3", "cn": "法国三台", "pick": true, "logo": "fr_france3.png"},
+        {"id": "法 France 4", "cn": "法国四台"},
+        {"id": "法 France 5", "cn": "法国五台"}
+      ]
+    },
+    {
+      "key": "德国",
+      "channels": [
+        {"id": "德 ZDF", "cn": "德国二台", "pick": true, "logo": "de_zdf.png"},
+        {"id": "德 RTL (Germany)", "cn": "RTL", "pick": true, "logo": "de_rtl.png"},
+        {"id": "德 arte (Germany)", "cn": "ARTE艺术", "pick": true, "logo": "de_arte.png"},
+        {"id": "德 3sat", "cn": "3sat"},
+        {"id": "德 n-tv", "cn": "n-tv新闻"}
+      ]
+    },
+    {
+      "key": "英国",
+      "channels": [
+        {"id": "英 BBC One", "cn": "BBC一台", "pick": true, "logo": "uk_bbc1.png"},
+        {"id": "英 Channel 4 (United Kingdom)", "cn": "四频道", "pick": true, "logo": "uk_c4.png"},
+        {"id": "英 Eurosport 1 UK", "cn": "欧洲体育一台", "pick": true, "logo": "uk_eurosport1.png"},
+        {"id": "英 TJC", "cn": "天润卫视"},
+        {"id": "英 Pop", "cn": "POP流行"}
+      ]
+    },
+    {
+      "key": "澳大利亚",
+      "channels": [
+        {"id": "澳 ABC TV", "cn": "ABC电视台", "pick": true, "logo": "au_abctv.png"},
+        {"id": "澳 ABC News (Australia)", "cn": "ABC新闻", "pick": true, "logo": "au_abcnews.png"},
+        {"id": "澳 Fox Sports News", "cn": "福克斯体育新闻", "pick": true, "logo": "au_fsn.png"},
+        {"id": "澳 10 Bold", "cn": "十号Bold"},
+        {"id": "澳 Star Channel International", "cn": "星空频道"}
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "key": "咪咕体育",
+      "channels": [
+        {"id": "咪咕 4K 台 1"},
+        {"id": "咪咕 4K 台 2"},
+        {"id": "咪咕 五星体育"},
+        {"id": "咪咕 劲爆体育"},
+        {"id": "咪咕 魅力足球"},
+        {"id": "咪咕 全民热练"},
+        {"id": "咪咕 睛彩竞技"},
+        {"id": "咪咕 睛彩篮球"},
+        {"id": "咪咕 游戏风云"},
+        {"id": "咪咕 精品体育"},
+        {"id": "咪咕 足球频道"},
+        {"id": "广东体育"},
+        {"id": "咪咕 睛彩广场舞"},
+        {"id": "咪咕 睛彩青少"}
+      ]
+    },
+    {
+      "key": "赛事",
+      "channels": [
+        {"id": "咪咕赛事台 01（赛事轮播）"},
+        {"id": "咪咕赛事台 02（赛事轮播）"},
+        {"id": "咪咕赛事台 03（赛事轮播）"},
+        {"id": "咪咕赛事台 04（赛事轮播）"},
+        {"id": "咪咕赛事台 05（赛事轮播）"},
+        {"id": "咪咕赛事台 06（赛事轮播）"},
+        {"id": "咪咕赛事台 07（赛事轮播）"},
+        {"id": "咪咕赛事台 08（赛事轮播）"},
+        {"id": "咪咕赛事台 09（赛事轮播）"},
+        {"id": "咪咕赛事台 10（赛事轮播）"},
+        {"id": "咪咕赛事台 11（赛事轮播）"},
+        {"id": "咪咕赛事台 12（赛事轮播）"},
+        {"id": "咪咕赛事台 13（赛事轮播）"},
+        {"id": "咪咕赛事台 14（赛事轮播）"},
+        {"id": "咪咕赛事台 15（赛事轮播）"},
+        {"id": "咪咕赛事台 16（赛事轮播）"},
+        {"id": "咪咕赛事台 17（赛事轮播）"},
+        {"id": "咪咕赛事台 18（赛事轮播）"},
+        {"id": "咪咕赛事台 19（赛事轮播）"},
+        {"id": "咪咕赛事台 20（赛事轮播）"},
+        {"id": "咪咕赛事台 21（赛事轮播）"},
+        {"id": "咪咕赛事台 22（赛事轮播）"},
+        {"id": "咪咕赛事台 23（赛事轮播）"},
+        {"id": "咪咕赛事台 24（赛事轮播）"},
+        {"id": "CCTV-5 体育"},
+        {"id": "CCTV-5+ 体育赛事"},
+        {"id": "CCTV-16 奥林匹克"}
+      ]
+    },
+    {
+      "key": "韩国电台",
+      "channels": [
+        {"id": "Arirang FM"},
+        {"id": "Arirang Radio"},
+        {"id": "GugakFM"},
+        {"id": "gukak"},
+        {"id": "TBN 교통방송"},
+        {"id": "TBN 울산교통방송"},
+        {"id": "MBC충북 표준FM"},
+        {"id": "MBC충북 FM4U"},
+        {"id": "befm"},
+        {"id": "JTV 매직FM"},
+        {"id": "Listen.moe (K-Pop)"},
+        {"id": "Big B Radio - Kpop"}
+      ]
+    }
+  ]
+}
