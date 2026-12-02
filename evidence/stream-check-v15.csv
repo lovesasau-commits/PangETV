@@ -1,0 +1,123 @@
+﻿分组,频道,tvg-id,是否可用,命中地址,尝试数,状态码,响应摘要
+中国,央视一套,CCTV1,是,http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009,1,200,HLS + 分片 OK
+中国,央视新闻,CCTV13,是,http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009,1,200,HLS + 分片 OK
+中国,湖南卫视,湖南卫视,是,http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8,1,200,HLS + 分片 OK
+中国,央视四套,CCTV4,是,http://38.75.136.137:98/gslb/dsdqpub/cctv4hd.m3u8?auth=testpub,1,200,HLS + 分片 OK
+中国,央视财经,CCTV2,是,http://192.151.150.154/live/cctv2hd.m3u8,1,200,HLS + 分片 OK
+中国,中国教育一台,,是,http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub,1,200,HLS + 分片 OK
+中国,央视超高清,,否,,4,403,<html>··<head><title>403 Forbidden</title></head>··<body>··<center><h1>403 Forbidden</h1></center>··<hr><center>openrest
+中国,央视超高清,,否,,4,0,TimeoutError: timed out
+中国,央视超高清,,否,,4,0,ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+中国,央视超高清,,是,http://107.150.60.122/live/cctv4k.m3u8,4,200,HLS + 分片 OK
+中国,浙江卫视,浙江卫视,是,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8,1,200,HLS + 分片 OK
+中国,东方卫视,东方卫视,是,https://iptv.catvod.com/catvod.php?id=dfws,1,200,HLS + 分片 OK
+中国,江苏卫视,江苏卫视,是,http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub,1,200,HLS + 分片 OK
+中国,北京卫视,北京卫视,是,http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8,1,200,HLS + 分片 OK
+中国,广东卫视,广东卫视,是,https://iptv.catvod.com/catvod.php?id=gdws,1,200,HLS + 分片 OK
+中国,深圳卫视,深圳卫视,是,https://iptv.catvod.com/catvod.php?id=szws,1,200,HLS + 分片 OK
+中国,山东卫视,山东卫视,是,https://iptv.catvod.com/catvod.php?id=sdws,1,200,HLS + 分片 OK
+中国,四川卫视,四川卫视,是,https://iptv.catvod.com/catvod.php?id=scws,1,200,HLS + 分片 OK
+韩国,阿里郎电视台,ArirangTV.kr,是,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8,1,200,HLS + 分片 OK
+韩国,TV朝鲜,TVChosun.kr,是,http://onair.cdn.tvchosun.com/origin1/_definst_/tvchosun_s1/playlist.m3u8,1,200,HLS + 分片 OK
+韩国,GCN24,GCN.kr,是,http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8,1,200,HLS + 分片 OK
+韩国,阿里郎UN,ArirangUN.kr,是,https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8,1,200,HLS + 分片 OK
+韩国,TV朝鲜2,TVChosun2.kr,是,http://onair2.cdn.tvchosun.com/origin2/_definst_/tvchosun_s3/playlist.m3u8,1,200,HLS + 分片 OK
+韩国,TBS首尔,TBSTV.kr,是,https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8,1,200,HLS + 分片 OK
+韩国,SBS首尔,HLDQDTV.kr,是,http://61.85.197.53:1935/jtv_live/myStream/playlist.m3u8,1,200,HLS + 分片 OK
+韩国,开放大学频道,OUN.kr,是,https://live.knou.ac.kr/knou1/live1/playlist.m3u8,1,200,HLS + 分片 OK
+韩国,佛诞电视台,BTNTV.kr,是,https://btn.nowcdn.co.kr/btn/btnlive2m/playlist.m3u8,1,200,HLS + 分片 OK
+韩国,韩国农村频道,RUTCTV.kr,是,http://d26sxnc75smwvh.cloudfront.net/livehttporigin/rutclive_720p2.stream/playlist.m3u8,1,200,HLS + 分片 OK
+韩国,CJ时尚,CJOnStyle.kr,是,https://live-ch1.cjonstyle.net/cjmalllive/stream2/playlist.m3u8,1,200,HLS + 分片 OK
+韩国,EBS青少年,,是,http://ebsonairios.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8,1,200,HLS + 分片 OK
+日本,NHK综合,NHKGeneralTV.jp@JOJGDTV,是,https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8,1,200,HLS + 分片 OK
+日本,富士电视台,FujiTV.jp@JOCXDTV,是,https://fujitv4.mov3.co/hls/fujitv.m3u8,1,200,HLS + 分片 OK
+日本,朝日电视台,TVAsahi.jp@JOEXDTV,是,https://tvasahi.mov3.co/hls/tvasahi.m3u8,1,200,HLS + 分片 OK
+日本,日本电视台,NipponTV.jp@JOAXDTV,是,https://ntv5.mov3.co/hls/ntv.m3u8,1,200,HLS + 分片 OK
+日本,CGNTV日本,CGNTVJapan.jp@SD,是,https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8,1,200,HLS + 分片 OK
+美国,CNN,CNN.us@SD,是,https://tvsen6.aynaott.com/cnn/index.m3u8,1,200,HLS + 分片 OK
+美国,NBC新闻,NBCNewsNOW.us@SD,是,https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001,1,200,HLS + 分片 OK
+美国,Newsmax,Newsmax2.us@SD,是,https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8,1,200,HLS + 分片 OK
+美国,HLN新闻,HLN.us@SD,是,http://23.237.104.106:8080/USA_HLN/index.m3u8,1,200,HLS + 分片 OK
+美国,彭博财经,BloombergTV.us@US,是,http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8,1,200,HLS + 分片 OK
+美国,天气频道,TheWeatherChannel.us@SD,是,https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8,1,200,HLS + 分片 OK
+法国,法国二台,France2.fr@SD,是,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8,1,200,HLS + 分片 OK
+法国,TF1,TF1.fr@SD,是,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8,1,200,HLS + 分片 OK
+法国,RMC探索,RMCDecouverte.fr@SD,是,https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8,1,200,HLS + 分片 OK
+法国,法国三台,France3.fr@National,是,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8,1,200,HLS + 分片 OK
+法国,法国五台,France5.fr@SD,是,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8,1,200,HLS + 分片 OK
+德国,德国二台,ZDF.de@SD,是,https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8,1,200,HLS + 分片 OK
+德国,RTL,RTL.de@SD,是,https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8,1,200,HLS + 分片 OK
+德国,ARTE艺术,arte.de@SD,是,https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8,1,200,HLS + 分片 OK
+德国,3sat,3sat.de@SD,是,https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8,1,200,HLS + 分片 OK
+德国,n-tv新闻,ntv.de@SD,是,https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8,1,200,HLS + 分片 OK
+英国,BBC一台,BBCOne.uk@London,是,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8,1,200,HLS + 分片 OK
+英国,四频道,Channel4.uk@UK,是,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8,1,200,HLS + 分片 OK
+英国,天润卫视,TJC.uk@SD,是,https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8,1,200,HLS + 分片 OK
+英国,POP流行,Pop.uk@SD,是,https://amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-popkids-lggb/playlist.m3u8,1,200,HLS + 分片 OK
+澳大利亚,ABC电视台,ABCTV.au@NSW,是,https://c.mjh.nz/abc-nsw.m3u8,1,200,HLS + 分片 OK
+澳大利亚,ABC新闻,ABCNews.au@Sydney,是,https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8,1,200,HLS + 分片 OK
+澳大利亚,福克斯体育新闻,FoxSportsNews.au@SD,是,https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8,1,200,HLS + 分片 OK
+澳大利亚,十号Bold,10Bold.au@Sydney,是,https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8,1,200,HLS + 分片 OK
+澳大利亚,星空频道,StarChannelInternational.gr@HD,是,https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8,1,200,HLS + 分片 OK
+咪咕体育,咪咕 4K 台 1,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000005180&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+咪咕体育,咪咕 4K 台 2,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000015686&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+咪咕体育,咪咕 五星体育,,是,http://38.75.136.137:98/gslb/dsdqpub/wxtyhd.m3u8?auth=testpub,1,200,HLS + 分片 OK
+咪咕体育,咪咕 劲爆体育,,是,http://183.237.95.108:9901/tsfile/live/1074_1.m3u8?key=txiptv&playlive=0&authid=0,1,200,HLS + 分片 OK
+咪咕体育,咪咕 魅力足球,,否,,3,0,ConnectionRefusedError: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+咪咕体育,咪咕 魅力足球,,否,,3,0,分片取不到 UnicodeEncodeError: 'ascii' codec can't encode characters in
+咪咕体育,咪咕 魅力足球,,是,http://171.8.138.124:8800/rtp/239.16.20.113:11130,3,200,直连媒体流 OK (application/octet-stream)
+咪咕体育,咪咕 全民热练,,是,http://gslbserv.itv.cmvideo.cn/3000000020000031315/1.m3u8?channel-id=FifastbLive&Contentid=3000000020000031315&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+咪咕体育,咪咕 睛彩竞技,睛彩竞技,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+咪咕体育,咪咕 睛彩篮球,睛彩篮球,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+咪咕体育,咪咕 游戏风云,,否,,8,0,ConnectionRefusedError: [WinError 10061] 由于目标计算机积极拒绝，无法连接。
+咪咕体育,咪咕 游戏风云,,否,,8,200,正文不像流: sign error
+咪咕体育,咪咕 游戏风云,,否,,8,0,分片取不到 UnicodeEncodeError: 'ascii' codec can't encode characters in
+咪咕体育,咪咕 游戏风云,,否,,8,200,正文不像流: sign error
+咪咕体育,咪咕 游戏风云,,否,,8,403,"{""code"":""40310014"",""msg"":""invalid Referer header""}"
+咪咕体育,咪咕 游戏风云,,否,,8,0,TimeoutError: timed out
+咪咕体育,咪咕 游戏风云,,否,,8,0,TimeoutError: timed out
+咪咕体育,咪咕 游戏风云,,是,http://171.8.138.124:8800/rtp/239.16.20.112:11120,8,200,直连媒体流 OK (application/octet-stream)
+咪咕体育,咪咕 精品体育,,是,https://epg.pw/stream/f7556eccd4ae06b0c2991fdc7a4f8388496559f728cc82459a8e50346040e226.m3u8,1,200,HLS + 分片 OK
+咪咕体育,咪咕 足球频道,,是,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8,1,200,HLS + 分片 OK
+咪咕体育,广东体育,,是,http://r.jdshipin.com/LiYdg,1,200,HLS + 分片 OK
+咪咕体育,咪咕 睛彩广场舞,睛彩广场舞,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011523&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+咪咕体育,咪咕 睛彩青少,睛彩少年,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011525&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 01（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000005308&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 02（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000005969&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 03（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000007218&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 04（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn//index.m3u8?channel-id=FifastbLive&Contentid=3000000001000008001&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 05（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000008176&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 06（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000008379&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 07（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000010129&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 08（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000010948&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 09（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000028638&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 10（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000001000031494&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 11（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000000097&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 12（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000002019&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 13（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000002809&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 14（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000003915&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 15（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000004193&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 16（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000005837&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 17（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000006077&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 18（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000006658&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 19（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000009788&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 20（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000010833&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 21（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000011297&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 22（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000011518&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 23（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000012558&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,咪咕赛事台 24（赛事轮播）,咪咕体育,是,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000012616&livemode=1&stbId=YanG-1989,1,200,HLS + 分片 OK
+赛事,CCTV-5 体育,CCTV5,是,http://74.91.26.218:82/live/cctv5hd.m3u8,1,200,HLS + 分片 OK
+赛事,CCTV-5+ 体育赛事,CCTV5+,是,http://74.91.26.218:82/live/cctv5p.m3u8,1,200,HLS + 分片 OK
+赛事,CCTV-16 奥林匹克,CCTV16,是,http://74.91.26.218:82/live/cctv16hd.m3u8,1,200,HLS + 分片 OK
+韩国电台,Arirang FM,,是,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8,1,200,HLS + 分片 OK
+韩国电台,Arirang Radio,ArirangRadio.kr,是,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8,1,200,HLS + 分片 OK
+韩国电台,GugakFM,,是,https://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/chunklist_w253831608.m3u8,1,200,HLS + 分片 OK
+韩国电台,gukak,,是,http://mgugaklive.nowcdn.co.kr/gugakradio/gugakradio.stream/playlist.m3u8,1,200,HLS + 分片 OK
+韩国电台,TBN 교통방송,,是,http://radio2.tbn.or.kr:1935/gyeongin/myStream/playlist.m3u8,1,200,HLS + 分片 OK
+韩国电台,TBN 울산교통방송,,是,http://radio2.tbn.or.kr:1935/ulsan/myStream/playlist.m3u8,1,200,HLS + 分片 OK
+韩国电台,MBC충북 표준FM,,是,http://211.33.246.4:32954/radio_stfm/myStream.sdp/chunklist_w392819215.m3u8,1,200,HLS + 分片 OK
+韩国电台,MBC충북 FM4U,,是,http://211.33.246.4:32954/radio_fm/myStream.sdp/chunklist_w348337231.m3u8,1,200,HLS + 分片 OK
+韩国电台,befm,,是,http://befm905.live.smilecdn.com:1935/befm905_live/live/playlist.m3u8,1,200,HLS + 分片 OK
+韩国电台,JTV 매직FM,,是,https://61ff3340258d2.streamlock.net/jtv_radio/myStream/chunklist_w111659793.m3u8,1,200,HLS + 分片 OK
+韩国电台,Listen.moe (K-Pop),,是,https://listen.moe/kpop/fallback,1,200,直连媒体流 OK (audio/mpeg)
+韩国电台,Big B Radio - Kpop,,是,https://antares.dribbcast.com/proxy/kpop?mp=/s,1,200,直连媒体流 OK (audio/aacp)
