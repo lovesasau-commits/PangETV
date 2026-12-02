@@ -8,6 +8,8 @@ import com.sasau.pangetv.model.Channel
  * 支持标准 #EXTINF 属性（tvg-id / tvg-logo / group-title 等）、
  * #EXTGRP、#EXTVLCOPT:http-referrer，并且允许一个频道下面跟多条 URL
  * （第一条是主源，其余是备用源，应用会自动换源）。
+ *
+ * 自定义属性 x-pick="1" 表示该频道要进首页「常看频道」专区。
  */
 object M3uParser {
 
@@ -37,7 +39,8 @@ object M3uParser {
                     tvgId = attrs["tvg-id"]?.takeIf { it.isNotBlank() },
                     urls = clean,
                     referer = referer,
-                    isAudio = group.contains("电台") || group.contains("Radio")
+                    isAudio = group.contains("电台") || group.contains("Radio"),
+                    pick = attrs["x-pick"]?.trim() in setOf("1", "true", "yes")
                 )
             )
             seq++

@@ -9,7 +9,9 @@ data class Channel(
     val tvgId: String? = null,
     val urls: List<String> = emptyList(),
     val referer: String? = null,
-    val isAudio: Boolean = false
+    val isAudio: Boolean = false,
+    /** 首页「常看频道」标记（列表里 x-pick="1"）。 */
+    val pick: Boolean = false
 ) {
     val primaryUrl: String get() = urls.firstOrNull().orEmpty()
 }
