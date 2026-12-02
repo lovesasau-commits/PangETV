@@ -11,12 +11,19 @@
     android:paddingEnd="16dp"
     android:paddingBottom="10dp">
 
-    <ImageView
-        android:id="@+id/ivLogo"
+    <FrameLayout
         android:layout_width="44dp"
         android:layout_height="44dp"
-        android:contentDescription="@null"
-        android:scaleType="centerCrop" />
+        android:background="@drawable/bg_pick_tile">
+
+        <ImageView
+            android:id="@+id/ivLogo"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
 
     <LinearLayout
         android:layout_width="0dp"

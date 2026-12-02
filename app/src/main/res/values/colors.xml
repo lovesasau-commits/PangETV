@@ -1,12 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="bg">#0E1116</color>
-    <color name="bg_elevated">#161B22</color>
+    <!-- 页面底色：近黑带一点冷蓝，卡片靠抬升而不是描边分层 -->
+    <color name="bg">#0A0D12</color>
+    <color name="bg_elevated">#151A22</color>
+    <color name="bg_elevated_2">#1E242E</color>
+
+    <!-- 品牌橙：全 App 唯一强调色 -->
     <color name="brand">#FF6A3D</color>
-    <color name="brand_dim">#8A3A20</color>
-    <color name="fg">#F2F5F8</color>
-    <color name="fg_dim">#9AA6B2</color>
-    <color name="divider">#232A33</color>
+    <color name="brand_dim">#7A3418</color>
+    <color name="brand_faint">#33FF6A3D</color>
+
+    <color name="fg">#F3F6FA</color>
+    <color name="fg_dim">#93A0AF</color>
+    <color name="fg_faint">#5D6875</color>
+
+    <color name="divider">#212936</color>
     <color name="ok">#3FB950</color>
     <color name="err">#F85149</color>
+
+    <!-- 台标底板：浅色，才能托住彩色官方台标 -->
+    <color name="logo_plate">#F4F6F9</color>
+    <color name="logo_plate_focus">#FFFFFF</color>
 </resources>
