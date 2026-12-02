@@ -31,8 +31,10 @@
 | 英国 | BBC一台 / 四频道 / 欧洲体育一台 |
 | 澳大利亚 | ABC电视台 / ABC新闻 / 福克斯体育新闻 |
 
-> 这 24 个台标**全部打进 APK 本地**（`assets/logos/`，527 KB），**不依赖任何外部图源**，
+> 这 24 个台标**全部打进 APK 本地**（`assets/logos/`，95 KB），**不依赖任何外部图源**，
 > 国内网络也能正常显示。取图过程见 `使用与安装说明.md` 第 4.3 节。
+> 台标按 58dp 的实际显示尺寸缩放压缩过（`_tools/slim_logos.py`，
+> 527 KB → 95 KB，逐文件明细见 `evidence/logo_slim.csv`）。
 
 应用本身不内置任何转码服务，也不收集任何数据——它只是把公开直播地址交给系统播放器去拉流。
 
@@ -77,6 +79,9 @@
 | **列表里无法标记「这个台进首页」** | 数据模型没这个维度 | `Channel` 加 `pick` 字段，解析器支持 `x-pick="1"` |
 | **列表自检按老栏目结构判，改完结构就报假失败** | 期望值写死成 v1.1 的栏目 | 改成对齐 `curation.json` 动态判定，并新增 5 项（共 13 项） |
 | **校验完把 APK 拷成旧版本文件名** | 版本号在脚本里写死 | 从 `build.gradle.kts` 读 `versionName`，并新增「24 个台标是否都进包」的校验 |
+| **台标原图最大 3840×2069 / 136 KB，整包 527 KB** | 直接把上游原图丢进 assets，没按实际显示尺寸（58dp）处理 | `_tools/slim_logos.py` 长边 320px LANCZOS + 三种编码取最小 → **527 KB → 95 KB**，APK 也小 442 KB |
+| **`tools/logos.json` 永远推不上 GitHub**（重试 3 次全失败） | 单批请求体超过连接器上限，报 `connector_payload_too_large` | 台标瘦身把它从 723 KB 压到 130 KB；同步脚本 `MAX_BYTES` 从 900 KB 改 250 KB、每批 8 个文件 |
+| **提交信息里版本号永远是 `vunknown`** | `read_version()` 用了 `re` 却漏 `import re`，异常被 `except Exception` 吞掉 | 补 `import re` |
 
 ## v1.1.0 修掉的真 bug（都是实测定位的，不是优化项）
 
@@ -96,7 +101,9 @@
 
 ## 功能
 
-- **顶部栏目条 = 唯一的频道分组入口**（遥控器左右键切换，默认进「常用」）
+- **两层就够**：首页（品牌区 + 8 地区 × 3 台台标按钮）→ 全部频道页（分类 chip + 搜索 + 列表）→ 播放。
+  打开即是内容，不用先选栏目
+- **首页「常看频道」按地区铺开**，每区 3 个**官方台标按钮 + 中文名**，点台标直接播
 - **跨栏目搜索**（按台名 / 栏目 / tvg-id 搜，同名台只出现一次）
 - **主源失败自动换源**：同一频道配多路镜像（最多 16 路），逐个试，失败自动切下一个；
   且**实测出流的那一路已排在第一位**
@@ -155,8 +162,8 @@ adb install -r PangETV-v1.2.0.apk
 
 ```
 文件名 : PangETV-v1.2.0.apk
-大小   : 8,397,161 字节（约 8.01 MB）
-SHA256 : B9B223FB83B0C1E375C1975177D90B087147532950B588CE9A73B8F81C6D1BC9
+大小   : 7,954,536 字节（约 7.59 MB）
+SHA256 : EB4C0719098A56CE4748453460A70B3C2500B364DADE2702A48C5DD91E91C6DC
 包名   : com.sasau.pangetv
 版本   : 1.2.0 (versionCode 3)
 minSdk : 21 (Android 5.0)   targetSdk : 34
@@ -192,6 +199,9 @@ tools/
   spot_check.py                每组抽几条快速复测
   kr_mirrors.json              上一次实测结果（build_playlist.py 读取）
   check_referer_binding.py     对照两种解析逻辑，看每个频道实际拿到哪个 Referer
+  logos.json                  24 个官方台标的 base64 清单（GitHub push_files 只能传文本）
+  logos_assets.py             台标 pack / restore / check（构建前自动 restore）
+  slim_logos.py               台标瘦身（长边 320px LANCZOS + 三种编码取最小，幂等）
   migu_probe/                  App 同款 HTTP 栈探针 + 咪咕 CDN 变量矩阵
 evidence/
   stream-check-v6.csv          298 频道旧口径全量实测（只验播放列表）
@@ -208,6 +218,8 @@ evidence/
   stream-check-final.json      v8+v9 合并判定（各轮都挂 = 真死）
   stream-check-final2.json     v10+v11 合并判定
   stream-check-final3.json     **v14+v15+v16 三轮合并判定，0 个真死台**
+  logo_slim.csv                台标瘦身对照表（上游原图 → 现状）
+  logo_slim_baseline.csv       上游原图基线（首次体检记录，报告固定按它出）
 ```
 
 ## 播放列表维护
