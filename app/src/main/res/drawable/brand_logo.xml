@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  胖鹅TV 品牌标（前景层 / 应用内品牌区通用）
+
+  设计：一只鹅的侧影——圆头 + 细长 S 形颈 + 楔形喙 + 一只眼，
+  头顶两道向外的信号弧 = 「鹅在看直播 / 在发信号」。
+  只用两个颜色：品牌橙 #FF6A3D + 喙的金黄 #FFC043（眼是镂空的深色）。
+
+  尺寸：viewport 108×108（自适应图标规范画布），
+  主体压在中心 66×66 的安全区内（约 25–85），圆形 / 方形 / 水滴形遮罩都不会切到。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 信号弧（外） -->
+    <path
+        android:pathData="M26.89,39.23 A25.5,25.5 0 0 1 73.11,39.23"
+        android:strokeColor="#FF6A3D"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round" />
+
+    <!-- 信号弧（内） -->
+    <path
+        android:pathData="M33.23,42.17 A18.5,18.5 0 0 1 66.77,42.17"
+        android:strokeColor="#FF6A3D"
+        android:strokeWidth="3.6"
+        android:strokeLineCap="round" />
+
+    <!-- 脖子：S 形，圆头圆尾 -->
+    <path
+        android:pathData="M46,60 C39,67 52,71 44,81"
+        android:strokeColor="#FF6A3D"
+        android:strokeWidth="7.5"
+        android:strokeLineCap="round" />
+
+    <!-- 头 -->
+    <path
+        android:fillColor="#FF6A3D"
+        android:pathData="M37,50 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0 z" />
+
+    <!-- 喙 -->
+    <path
+        android:fillColor="#FFC043"
+        android:pathData="M60,44 L74,49.5 L60,55 Z" />
+
+    <!-- 眼（深色镂空） -->
+    <path
+        android:fillColor="#0E1116"
+        android:pathData="M52.3,46 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0 z" />
+</vector>
