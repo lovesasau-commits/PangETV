@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  电视桌面横幅（LEANBACK 启动器用）。
+  左侧是品牌标本体（与 res/drawable/brand_logo.xml 同一套路径，
+  用 group 做缩放平移），右侧是屏幕 + 播放键。
+-->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="320dp"
     android:height="180dp"
@@ -9,19 +14,38 @@
         android:fillColor="#0E1116"
         android:pathData="M0,0 h320 v180 h-320 z" />
 
-    <!-- 左：橙色大鹅 -->
-    <path
-        android:fillColor="#FF6A3D"
-        android:pathData="M62,120 m-34,0 a34,34 0 1 0 68,0 a34,34 0 1 0 -68,0 z" />
-    <path
-        android:fillColor="#FF6A3D"
-        android:pathData="M84,112 c12,-30 34,-42 48,-32 c12,8 5,26 -11,33 c-12,6 -27,6 -37,-1 z" />
-    <path
-        android:fillColor="#FFC043"
-        android:pathData="M130,80 l28,8 l-28,12 z" />
-    <path
-        android:fillColor="#F2F5F8"
-        android:pathData="M118,96 m-5,0 a5,5 0 1 0 10,0 a5,5 0 1 0 -10,0 z" />
+    <!-- 左：品牌标（放大 1.9 倍后平移到左侧） -->
+    <group
+        android:scaleX="1.9"
+        android:scaleY="1.9"
+        android:translateX="-10"
+        android:translateY="-9">
+
+        <path
+            android:pathData="M26.89,39.23 A25.5,25.5 0 0 1 73.11,39.23"
+            android:strokeColor="#FF6A3D"
+            android:strokeWidth="3.6"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M33.23,42.17 A18.5,18.5 0 0 1 66.77,42.17"
+            android:strokeColor="#FF6A3D"
+            android:strokeWidth="3.6"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M46,60 C39,67 52,71 44,81"
+            android:strokeColor="#FF6A3D"
+            android:strokeWidth="7.5"
+            android:strokeLineCap="round" />
+        <path
+            android:fillColor="#FF6A3D"
+            android:pathData="M37,50 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0 z" />
+        <path
+            android:fillColor="#FFC043"
+            android:pathData="M60,44 L74,49.5 L60,55 Z" />
+        <path
+            android:fillColor="#0E1116"
+            android:pathData="M52.3,46 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0 z" />
+    </group>
 
     <!-- 右：屏幕框 -->
     <path
