@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  自适应启动图标（API 26+）：深色底板 + 品牌标前景。
+  品牌标本体在 res/drawable/brand_logo.xml，
+  前景层与旧版 mipmap 图标用的是同一套路径，不会跑偏。
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_launcher_bg" />
+    <foreground android:drawable="@drawable/brand_logo" />
+    <monochrome android:drawable="@drawable/brand_logo" />
+</adaptive-icon>

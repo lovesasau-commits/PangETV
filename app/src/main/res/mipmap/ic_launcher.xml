@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  旧版启动图标（API 21–25）：深色圆角底板 + 品牌标。
+  API 26+ 走 mipmap-anydpi-v26/ic_launcher.xml（自适应图标）。
+
+  为什么不用位图：GitHub 的 push_files 只能传文本，二进制 PNG 推上去会变形。
+  矢量在 Android 5.0 起就是原生支持的，任意分辨率都清晰，一条路径不用维护两份。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 圆角底板 -->
+    <path
+        android:fillColor="#0E1116"
+        android:pathData="M20,0 h68 a20,20 0 0 1 20,20 v68 a20,20 0 0 1 -20,20 h-68 a20,20 0 0 1 -20,-20 v-68 a20,20 0 0 1 20,-20 z" />
+
+    <!-- 品牌标（与 drawable/brand_logo.xml 同一套路径，放大到 80% 后居中偏上） -->
+    <group
+        android:scaleX="0.8"
+        android:scaleY="0.8"
+        android:translateX="14"
+        android:translateY="10">
+
+        <path
+            android:pathData="M26.89,39.23 A25.5,25.5 0 0 1 73.11,39.23"
+            android:strokeColor="#FF6A3D"
+            android:strokeWidth="3.6"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M33.23,42.17 A18.5,18.5 0 0 1 66.77,42.17"
+            android:strokeColor="#FF6A3D"
+            android:strokeWidth="3.6"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M46,60 C39,67 52,71 44,81"
+            android:strokeColor="#FF6A3D"
+            android:strokeWidth="7.5"
+            android:strokeLineCap="round" />
+        <path
+            android:fillColor="#FF6A3D"
+            android:pathData="M37,50 a13,13 0 1,0 26,0 a13,13 0 1,0 -26,0 z" />
+        <path
+            android:fillColor="#FFC043"
+            android:pathData="M60,44 L74,49.5 L60,55 Z" />
+        <path
+            android:fillColor="#0E1116"
+            android:pathData="M52.3,46 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0 z" />
+    </group>
+</vector>

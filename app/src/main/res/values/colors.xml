@@ -21,4 +21,7 @@
     <!-- 台标底板：浅色，才能托住彩色官方台标 -->
     <color name="logo_plate">#F4F6F9</color>
     <color name="logo_plate_focus">#FFFFFF</color>
+
+    <!-- 启动图标底板：自适应图标（API 26+）的 background 层 -->
+    <color name="ic_launcher_bg">#0E1116</color>
 </resources>
