@@ -4,6 +4,24 @@
 **v1.2.0 重新设计了首页**：进来直接是「常看频道」——按 8 个地区铺开，每区 3 个
 **官方台标按钮 + 中文名**，点一下就播。内置 **111 个频道**（v1.1 是 292 个，减少 62%）。
 
+## 品牌标
+
+![胖鹅TV 品牌标](brand_logo.svg)
+
+一只鹅的侧影——圆头 + 细长 S 形颈 + 楔形喙 + 一只眼，头顶两道向外的**信号弧**
+（= 鹅在看直播 / 在发信号）。只用两个颜色：品牌橙 `#FF6A3D` + 喙的金黄 `#FFC043`。
+
+**纯矢量**（`res/drawable/brand_logo.xml`），任意分辨率都清晰：
+桌面启动图标（自适应图标 + 旧版矢量图标）、首页品牌区、电视桌面横幅，
+四处用的是**同一套路径**，不会跑偏。
+
+> 旧版 v1.0 的 `drawable/ic_launcher.xml`（「橙电视 + 屏内鹅头」）已删——
+> 它在 Android 8+ 的自适应图标下会被圆形遮罩切掉两侧。
+> **仓里一个二进制都没有**：`push_files` 只能传文本，位图推上去会变形，
+> 所以旧版图标也是矢量（`res/mipmap/ic_launcher.xml`，Android 5.0 起原生支持矢量）。
+> 本机没有 SVG 渲染库，所以矢量 → PNG 的渲染走**无头 Chrome**（`tools/vector_preview.py`），
+> 改一行路径就能立刻看到渲染结果，不用真机。
+
 | 栏目 | 频道数 | 内容 | 说明 |
 |---|---:|---|---|
 | **中国** | 15 | 央视 1/2/4/13/4K/16、CETV-1 + 全国卫视 | 多镜像自动换源 |
@@ -82,6 +100,7 @@
 | **台标原图最大 3840×2069 / 136 KB，整包 527 KB** | 直接把上游原图丢进 assets，没按实际显示尺寸（58dp）处理 | `_tools/slim_logos.py` 长边 320px LANCZOS + 三种编码取最小 → **527 KB → 95 KB**，APK 也小 442 KB |
 | **`tools/logos.json` 永远推不上 GitHub**（重试 3 次全失败） | 单批请求体超过连接器上限，报 `connector_payload_too_large` | 台标瘦身把它从 723 KB 压到 130 KB；同步脚本 `MAX_BYTES` 从 900 KB 改 250 KB、每批 8 个文件 |
 | **提交信息里版本号永远是 `vunknown`** | `read_version()` 用了 `re` 却漏 `import re`，异常被 `except Exception` 吞掉 | 补 `import re` |
+| **启动图标在 Android 8+ 被圆形遮罩切掉两侧** | v1.0 用的是一张「普通图标」矢量（`drawable/ic_launcher.xml`），不是自适应图标 | 改成 `mipmap-anydpi-v26/ic_launcher.xml`（深底 + 前景 + monochrome 三层）+ 5 档旧版 mipmap 位图；品牌标改成纯矢量 `drawable/brand_logo.xml`，**任意分辨率不糊** |
 
 ## v1.1.0 修掉的真 bug（都是实测定位的，不是优化项）
 
@@ -162,8 +181,8 @@ adb install -r PangETV-v1.2.0.apk
 
 ```
 文件名 : PangETV-v1.2.0.apk
-大小   : 7,954,536 字节（约 7.59 MB）
-SHA256 : EB4C0719098A56CE4748453460A70B3C2500B364DADE2702A48C5DD91E91C6DC
+大小   : 7,956,219 字节（约 7.59 MB）
+SHA256 : A400549F52A36588B8F7613F845C9B24013A7BD518C9B406E7FB72DBCBC38D56
 包名   : com.sasau.pangetv
 版本   : 1.2.0 (versionCode 3)
 minSdk : 21 (Android 5.0)   targetSdk : 34
@@ -173,9 +192,14 @@ minSdk : 21 (Android 5.0)   targetSdk : 34
 ## 目录结构
 
 ```
+brand_logo.svg                品牌标 SVG（给 README / 文档用；仓里全文本，没有二进制）
 app/src/main/
   assets/playlist.m3u          内置播放列表（111 频道，带地区分组与多镜像）
   assets/logos/                24 个常看台的**官方台标**（本地 PNG，运行时不依赖网络）
+  res/drawable/brand_logo.xml  **品牌标本体**（纯矢量，启动图标 / 首页 / 横幅共用）
+  res/drawable/app_banner.xml  电视桌面横幅（左侧就是品牌标）
+  res/mipmap-anydpi-v26/ic_launcher.xml  自适应启动图标（API 26+）
+  res/mipmap/ic_launcher.xml   旧版启动图标（API 21–25，也是矢量）
   java/com/sasau/pangetv/
     MainActivity.kt            首页：品牌区 + 8 地区 × 3 台台标按钮 + 更多频道入口
     ChannelsActivity.kt        二级页：分类 chip + 跨分类搜索 + 完整列表
@@ -202,6 +226,8 @@ tools/
   logos.json                  24 个官方台标的 base64 清单（GitHub push_files 只能传文本）
   logos_assets.py             台标 pack / restore / check（构建前自动 restore）
   slim_logos.py               台标瘦身（长边 320px LANCZOS + 三种编码取最小，幂等）
+  vector_preview.py           矢量 → SVG → 无头 Chrome 渲染（品牌标改完立刻能看效果）
+  brand_assets.py             出品牌标 PNG 与展示图
   migu_probe/                  App 同款 HTTP 栈探针 + 咪咕 CDN 变量矩阵
 evidence/
   stream-check-v6.csv          298 频道旧口径全量实测（只验播放列表）
@@ -263,6 +289,27 @@ python tools/check_playlist.py
 `check_playlist.py` 是列表层面的回归检查，专抓会变成真 bug 的问题——
 其中第 3 项（`#EXTVLCOPT` 必须在自家频道的 URL 之前）就是 **TV Chosun 403 的根因**：
 写反了 Referer 会整体错位一个频道，App 拿到的是上一个频道的 Referer。
+
+## 品牌标维护
+
+品牌标本体是 `app/src/main/res/drawable/brand_logo.xml`（**纯矢量，唯一真源**）。
+启动图标位图、电视横幅、README 里的 PNG 都是从它生成的。
+
+```bash
+# 改完矢量先看效果（无需真机、无需装任何渲染库）
+python tools/vector_preview.py preview app/src/main/res/drawable/brand_logo.xml
+python tools/vector_preview.py sheet   app/src/main/res/drawable/brand_logo.xml   # 512/192/96/48/32 对照
+
+# 从矢量渲染各密度预览图（不写进 res/：二进制推不上 GitHub）
+python tools/vector_preview.py legacy  app/src/main/res/drawable/brand_logo.xml
+
+# 出 README 用 SVG 与展示图
+python tools/brand_assets.py
+```
+
+> 渲染走**无头 Chrome**（SVG 语义和 Android VectorDrawable 一致），
+> 所以看到的形状就是 APK 里真正的形状。
+> `tools/vector_preview.py` 会自动向上找 `app/src/main/res` 定位工程根，放哪都能跑。
 
 ## 声明
 
